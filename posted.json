@@ -896,6 +896,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "am",
+      "gun": "wz55-striga",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "ZLR Type C",
+        "FTAC Silent Recon",
+        "GW Sender 500",
+        "50 Round Drum Mag",
+        "Wire Stock"
+      ],
+      "hook": "patch-buff + rank hook (Nov 13: max damage range +22%, #1 close range on most trackers) + 617 ms TTK / 96 ms sprint-to-fire, screenshot-send-to-duo; question: Striga or VEL 46 up close",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#wz55striga",
+          "#warzoneloadout",
+          "#codloadouts",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#wz55striga",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "pm",
+      "gun": "han-86",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "HAN 86 Silenced 413mm",
+        "ZLR Type C",
+        "FTAC Griplord 80",
+        "5.56 NATO Overpressured",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "slept-on comeback hook (off the radar since launch, Nov 13 max damage range to 32 m) + silenced barrel frees the muzzle slot, save-for-tonight; question: Han 86 or Cronen Osprey as your MP AR",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#han86",
+          "#mw4loadout",
+          "#classsetup",
+          "#modernwarfare4"
+        ],
+        "youtube": [
+          "#mw4",
+          "#han86",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
