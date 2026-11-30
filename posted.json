@@ -966,6 +966,77 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "am",
+      "gun": "cronen-osprey",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Locus PX3 Canted",
+        "FSS IS300",
+        "IO-556 Tac 18\"",
+        "FSS Fireline Grip",
+        "60 Round Mag"
+      ],
+      "hook": "consensus-#1 stat hook (only 13 ms slower at 40 m than up close: 612 vs 625 ms) + full build in caption, screenshot-send-to-duo; question: nerf it next update or leave it alone",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#cronenosprey",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#cronenosprey",
+          "#warzoneloadout",
+          "#shorts",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "pm",
+      "gun": "hyeon-burst",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "apex": true,
+      "build": [
+        "FSS IS40",
+        "Mugi Ingoem 559mm",
+        "FSS Tac90 Grip",
+        "HVY-80 Stockpad",
+        "SZ Gen.6 PEQ"
+      ],
+      "hook": "nerf-paradox hook (Hyperburst Apex max damage 30 to 23 on Nov 5, top build still runs it) + full build with Apex, save-for-tonight; question: still worth the Hyperburst after the nerf, yes/no",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#hyeonburst",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#hyeonburst",
+          "#mw4loadout",
+          "#shorts",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
