@@ -1107,6 +1107,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "am",
+      "gun": "kg7-vulcan",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Gauge-12 Mono",
+        "Haebang RMT762 29\"",
+        "TT G76-RP Stock",
+        "7.62x54mmR High Velocity",
+        "KT76 Light Bolt"
+      ],
+      "hook": "Reloaded-day hook (Season 1 Reloaded drops today, KG-7 still #1 sniper) + 835 m/s / 2.6x headshot stats, screenshot-send-to-sniper-duo; question: KG-7 or Mosin-Nagant for your sniper slot",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#kg7vulcan",
+          "#warzonesniper",
+          "#warzoneloadout",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#kg7vulcan",
+          "#shorts",
+          "#warzonesniper",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "pm",
+      "gun": "cronen-osprey",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Mil-Tac Suppressor",
+        "Cronen 56",
+        "5.56 NATO Overpressured",
+        "60 Round Mag",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "TTK-at-range stat hook (272 ms up close, 311 ms mid range) + fully suppressed 60-round build, save-for-new-Reloaded-maps; question: Osprey or Kastov 762 for your main AR",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#cronenosprey",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#mw4season1"
+        ],
+        "youtube": [
+          "#mw4",
+          "#cronenosprey",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
