@@ -1,17 +1,17 @@
 {
- "generated": "2026-11-25",
- "score": 44,
+ "generated": "2026-12-03",
+ "score": 43,
  "components": {
   "completeness": {
-   "value": 96,
+   "value": 95,
    "weight": 35
   },
   "recency": {
-   "value": 4,
+   "value": 0,
    "weight": 30
   },
   "patch_fit": {
-   "value": 10,
+   "value": 13,
    "weight": 25
   },
   "reliability": {
@@ -24,7 +24,7 @@
   "reason": "Only one measurement source; independent agreement cannot be calculated."
  },
  "liveStatsMeasured": "2026-10-27",
- "liveStatsAgeDays": 29,
+ "liveStatsAgeDays": 37,
  "weapons": {
   "han-86": {
    "confidence": "Medium",
@@ -136,6 +136,18 @@
    "completeness": 76,
    "patchAffected": true,
    "unavailable": [
+    "ttk15",
+    "ttk40",
+    "ttk80",
+    "ttk100"
+   ]
+  },
+  "jak-12": {
+   "confidence": "Medium",
+   "completeness": 71,
+   "patchAffected": false,
+   "unavailable": [
+    "kick",
     "ttk15",
     "ttk40",
     "ttk80",

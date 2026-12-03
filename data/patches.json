@@ -1,5 +1,145 @@
 [
   {
+    "date": "2026-12-02",
+    "season": "Season 1",
+    "title": "Season 1 Reloaded update",
+    "summary": "Season 1 Reloaded adds the JAK 12 shotgun, the ZLR Talonhawk melee weapon and the M16 Burst Apex for the M4. Most ARs, SMGs and shotguns get range or damage buffs, the Mosin-Nagant and Oris 8.6 lose some range, and Birdseye shows less of the map.",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+    "changes": [
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "axion",
+        "text": "Max damage range up from 24.89 m to 29.21 m. Lower torso multiplier up from 1 to 1.1."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "hyeon-burst",
+        "text": "Max damage range up from 22.86 m to 29.21 m. Min damage up from 22 to 25."
+      },
+      {
+        "sec": "w",
+        "type": "adjust",
+        "weapon": "hyeon-burst",
+        "text": "Hyeon Auto Apex: max damage down from 34 to 31, max damage range down from 33.53 m to 29.97 m, min damage down from 30 to 29. Lower torso, upper torso and neck multipliers up from 1 to 1.1."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "cronen-squall",
+        "text": "Max damage up from 28 to 29. Head multiplier up from 1.35 to 1.45. Lower torso multiplier up from 1 to 1.1."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "oden",
+        "text": "Head multiplier up from 1.4 to 1.48."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "patriot-xmr",
+        "text": "Head multiplier up from 1.3 to 1.35."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "csg-35",
+        "text": "Max damage range up from 11.18 m to 12.7 m. First mid damage range up from 22.61 m to 25.4 m. Leg multiplier up from 0.95 to 1."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "x58-nyx",
+        "text": "Max damage range up from 12.45 m to 13.97 m."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "warlord",
+        "text": "Mid damage ranges up: 4.06 m to 4.32 m and 6.86 m to 7.37 m."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "rezi-12",
+        "text": "Mid damage ranges up: 4.57 m to 5.59 m, 7.11 m to 7.62 m and 9.14 m to 10.41 m. Min damage up from 14 to 15."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "rezi-12",
+        "text": "Rezi 12 Enforcement Apex: mid damage ranges up from 5.33 m to 6.1 m and 7.87 m to 8.64 m."
+      },
+      {
+        "sec": "w",
+        "type": "nerf",
+        "weapon": "mosin-nagant",
+        "text": "Max damage range down from 43.18 m to 40.64 m."
+      },
+      {
+        "sec": "w",
+        "type": "nerf",
+        "weapon": "oris-86",
+        "text": "Max damage range down from 22.61 m to 21.59 m."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "mar-9",
+        "text": "Mar-9E1 Apex: first mid damage up from 24 to 25."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "finn-lmg",
+        "text": "FiNN Adverse Apex: max damage up from 20 to 25, first mid damage up from 19 to 20, min damage up from 16 to 17. Leg multiplier up from 0.9 to 1."
+      },
+      {
+        "sec": "w",
+        "type": "buff",
+        "weapon": "type-73",
+        "text": "Type 73 Assault Apex: max damage up from 25 to 33."
+      },
+      {
+        "sec": "g",
+        "type": "nerf",
+        "item": "Birdseye",
+        "text": "Minimap zoom-out cut from 3x to 1.4x."
+      },
+      {
+        "sec": "g",
+        "type": "adjust",
+        "item": "Tactical Insertion and Wheelson",
+        "text": "Can no longer be used to get out of bounds."
+      },
+      {
+        "sec": "g",
+        "type": "adjust",
+        "item": "SAM Turret",
+        "text": "Players can no longer stand in front of a SAM Turret to stop it destroying a UAV."
+      }
+    ],
+    "modes": [
+      "New weapons: JAK 12 shotgun and ZLR Talonhawk melee weapon, plus the M16 Burst Apex for the M4, all from the War on Christmas Event Pass.",
+      "New 6v6 maps: Ministry and Overflow.",
+      "New Counter Attack mode and a Hardcore Season 1 Reloaded playlist. Ranked Preseason, Hardpoint, Search and Destroy and Hijack are coming soon.",
+      "Specialist: equip it through Killstreaks or Perks to earn bonus Perks, which reset on death.",
+      "Events: Threat Briefing: Deathstalker starts Thursday, and Joint Fire runs for 24 hours every Friday of Season 1.",
+      "DMZ: PvE deployments now offer Neutral or Contested lobbies. Contested gives 20% more Player and Weapon XP, Danger Pay and better Lieutenant and loot drops. X01 is always Contested.",
+      "DMZ: Lieutenant Dog Tags are worth less at exfil in PvE, and enemy SAM Sites now target helicopters."
+    ],
+    "other": [
+      "Mastercraft colors and materials now carry over to attachments that aren't visually locked.",
+      "Hit registration, hitmarkers and incoming damage indicators were changed under Combat Clarity.",
+      "Fixed loadouts resetting on Prestige (this should only happen for Classic Prestige).",
+      "Fixed semi-auto firing delays, including on pistols.",
+      "Fixed a Mojave .357 damage mismatch and Cronen Osprey camo challenges showing Hyeon Burst progress.",
+      "DMZ: many X01, Trait, vehicle, audio and UI fixes, and the LTV .50 Cal now overheats."
+    ]
+  },
+  {
     "date": "2026-11-23",
     "season": "Season 1",
     "title": "November 23 update",

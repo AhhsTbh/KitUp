@@ -1854,6 +1854,69 @@
     "alt": true
   },
   {
+    "name": "JAK 12 Versatile",
+    "note": "320 ms ADS.",
+    "role": "Shotgun · Versatile",
+    "tier": "",
+    "w": "jak-12",
+    "apex": false,
+    "att": [
+      {
+        "s": "Muzzle",
+        "n": "EXP Firelite 12"
+      },
+      {
+        "s": "Barrel",
+        "n": "XRK Rev-1200"
+      },
+      {
+        "s": "Laser",
+        "n": "QFL-S4.5"
+      },
+      {
+        "s": "Magazine",
+        "n": "30 Round Drum"
+      },
+      {
+        "s": "Underbarrel",
+        "n": "Mire-50 Tac Grip"
+      }
+    ],
+    "code": "l-eyJ2IjoxLCJuIjoiSkFLIDEyIFZlcnNhdGlsZSIsIm8iOiJNaW4tSGVlIiwicCI6WyJqYWstMTIiLDAsW1siTXV6emxlIiwiRVhQIEZpcmVsaXRlIDEyIl0sWyJCYXJyZWwiLCJYUksgUmV2LTEyMDAiXSxbIkxhc2VyIiwiUUZMLVM0LjUiXSxbIk1hZ2F6aW5lIiwiMzAgUm91bmQgRHJ1bSJdLFsiVW5kZXJiYXJyZWwiLCJNaXJlLTUwIFRhYyBHcmlwIl1dXSwicyI6WyJrcmFpdC1wNjgiLDAsW11dLCJlIjpbInN0aWNreSIsImNvbmN1c3Npb24iLCJwb3J0YWJsZS1yYWRhciJdLCJrIjpbInF1aWNrLWZpeCIsImJsb29kLXJ1c2giLCJsZXRoYWwtcmVhY2giXSwieiI6WyJ1YXYiLCJib21iLWdsaWRlciIsImNyb3NzZmlyZSJdfQ"
+  },
+  {
+    "name": "JAK 12 Apex",
+    "note": "320 ms ADS.",
+    "role": "Shotgun · Apex",
+    "tier": "",
+    "w": "jak-12",
+    "apex": false,
+    "att": [
+      {
+        "s": "Muzzle",
+        "n": "FTAC LTS-707"
+      },
+      {
+        "s": "Barrel",
+        "n": "Crestline-54 MKV"
+      },
+      {
+        "s": "Stock",
+        "n": "LT-JK12 Sleeve"
+      },
+      {
+        "s": "Rear Grip",
+        "n": "JAK Stonegrip"
+      },
+      {
+        "s": "Underbarrel",
+        "n": "FSS Tac90 Grip"
+      }
+    ],
+    "code": "l-eyJ2IjoxLCJuIjoiSkFLIDEyIEFwZXgiLCJvIjoiTWluLUhlZSIsInAiOlsiamFrLTEyIiwwLFtbIk11enpsZSIsIkZUQUMgTFRTLTcwNyJdLFsiQmFycmVsIiwiQ3Jlc3RsaW5lLTU0IE1LViJdLFsiU3RvY2siLCJMVC1KSzEyIFNsZWV2ZSJdLFsiUmVhciBHcmlwIiwiSkFLIFN0b25lZ3JpcCJdLFsiVW5kZXJiYXJyZWwiLCJGU1MgVGFjOTAgR3JpcCJdXV0sInMiOlsia3JhaXQtcDY4IiwwLFtdXSwiZSI6WyJzdGlja3kiLCJjb25jdXNzaW9uIiwicG9ydGFibGUtcmFkYXIiXSwiayI6WyJxdWljay1maXgiLCJibG9vZC1ydXNoIiwibGV0aGFsLXJlYWNoIl0sInoiOlsidWF2IiwiYm9tYi1nbGlkZXIiLCJjcm9zc2ZpcmUiXX0",
+    "alt": true
+  },
+  {
     "name": "SANG 9mm Versatile",
     "note": "324 ms TTK up close, 424 ms at mid range, 170 ms ADS. Picked in 2.1% of live loadouts.",
     "role": "Pistol · Versatile",

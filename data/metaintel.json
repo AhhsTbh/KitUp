@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-03",
  "trend": {
   "status": "data_unavailable",
   "days": 4,
@@ -11,11 +11,6 @@
    "date": "2026-11-19",
    "patch": "November 19 update"
   },
-  "han-86": {
-   "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
   "kastov-762": {
    "status": "Recently buffed",
    "date": "2026-11-19",
@@ -23,53 +18,48 @@
   },
   "oden": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "hyeon-burst": {
-   "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "status": "Recently changed",
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "patriot-xmr": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "ppsh-41": {
    "status": "Recently buffed",
    "date": "2026-11-19",
    "patch": "November 19 update"
   },
-  "wz55-striga": {
-   "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
   "x58-nyx": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "finn-lmg": {
-   "status": "Recently changed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "status": "Recently buffed",
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "type-73": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "warlord": {
    "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "axion": {
    "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "iso-nightshade": {
    "status": "Recently buffed",
@@ -78,58 +68,33 @@
   },
   "rezi-12": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "mosin-nagant": {
-   "status": "Recently changed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "status": "Recently nerfed",
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "oris-86": {
    "status": "Recently nerfed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
-  "krait-p68": {
-   "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
-  "astaroth-57": {
-   "status": "Recently nerfed",
-   "date": "2026-11-11",
-   "patch": "November 11 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "cronen-squall": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "csg-35": {
    "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   },
   "mar-9": {
    "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
-  "50-gs": {
-   "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
-  "sang-9mm": {
-   "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
-  },
-  "mojave-357": {
-   "status": "Recently buffed",
-   "date": "2026-11-13",
-   "patch": "November 13 update"
+   "date": "2026-12-02",
+   "patch": "Season 1 Reloaded update"
   }
  }
 }

@@ -1069,6 +1069,55 @@
       "pick": 0.6
     },
     {
+      "id": "jak-12",
+      "name": "JAK 12",
+      "cat": "sg",
+      "unlock": 0,
+      "levels": 60,
+      "mag": 8,
+      "reserve": 16,
+      "rpm": 323,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "about": "Full-auto shotgun that shreds anything up close. Its pellet spread falls off fast, so close the distance before you fire.",
+      "apex": {
+        "name": "JAK Barrage",
+        "about": "Fires a salvo of adhesive explosives that stick to surfaces and targets before detonating. Comes with the Blixem JAK 12 blueprint on the War on Christmas Event Pass premium track.",
+        "blocks": []
+      },
+      "live": {
+        "hRecoil": 20.1,
+        "vRecoil": 77.7,
+        "sway": 0.54,
+        "rpm": 324,
+        "prefire": 100,
+        "pen": 9,
+        "move": 4.72,
+        "adsMove": 3.09,
+        "sprint": 6.26,
+        "tac": 7.34,
+        "vel": 320,
+        "hitscan": 16,
+        "ads": 320,
+        "stf": 210,
+        "raise": 1067,
+        "drop": 800,
+        "reload": 3000,
+        "mag": 8
+      },
+      "liveAsOf": "2026-12-03",
+      "unlockNote": "Season 1 Reloaded: earned from the free track of the War on Christmas Event Pass. Earn XP in any mode to unlock it."
+    },
+    {
       "id": "finn-lmg",
       "name": "FiNN LMG",
       "cat": "lmg",

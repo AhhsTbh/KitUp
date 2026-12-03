@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-02",
+    "tag": "Patch",
+    "title": "Reloaded buffs ARs, SMGs and shotguns",
+    "body": "The Dec 2 update stretches range on the Axion, Hyeon Burst, CSG-35, X-58 Nyx, Rezi 12 and Warlord, and boosts several Apex attachments, including the Type 73 Assault (25 to 33 max damage). The Mosin-Nagant and Oris 8.6 lose some range, and Birdseye's minimap zoom drops from 3x to 1.4x.",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
+  },
+  {
+    "date": "2026-12-02",
+    "tag": "Season 1",
+    "title": "New gun: JAK 12 shotgun",
+    "body": "The full-auto JAK 12 shotgun is a free reward on the War on Christmas Event Pass. It holds 8 rounds, fires at 323 RPM and levels to 60. The premium track's Blixem blueprint adds the JAK Barrage Apex, which fires sticky explosives.",
+    "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+  },
+  {
+    "date": "2026-12-02",
+    "tag": "Season 1",
+    "title": "Season 1 Reloaded is live",
+    "body": "Reloaded brings the Ministry and Overflow maps, the new Counter Attack mode, the ZLR Talonhawk melee weapon and the M16 Burst Apex for the M4. Stay Frosty and Snowball Fight arrive Dec 9, DMZ adds Neutral and Contested PvE lobbies, and a free trial runs Dec 18 to 21.",
+    "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+  },
+  {
     "date": "2026-11-23",
     "tag": "Patch",
     "title": "DMZ damage cut and a Thanksgiving event",
@@ -61,26 +82,5 @@
     "title": "Warzone Season 1 detailed",
     "body": "MW4 comes to Warzone on Nov 6 with the new Hajin Battle Royale map, the Zodiac Resurgence map, all 33 MW4 weapons and shared progression. Verdansk and Rebirth Island return later in the season.",
     "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1"
-  },
-  {
-    "date": "2026-10-28",
-    "tag": "Season 1",
-    "title": "Season 1 intel revealed",
-    "body": "Season 1 starts Nov 6 with Backstab, Canyon and a reimagined Shoot House, the X01 DMZ location, the Cronen Osprey and CSG-35, and a 100-tier battle pass for 1,100 CP.",
-    "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement"
-  },
-  {
-    "date": "2026-10-22",
-    "tag": "Live",
-    "title": "Multiplayer is live early",
-    "body": "Set your Call of Duty account address to New Zealand and Multiplayer opens now on every platform.",
-    "url": null
-  },
-  {
-    "date": "2026-10-23",
-    "tag": "Launch",
-    "title": "Modern Warfare 4 launches",
-    "body": "Full release at midnight local time with 33 weapons, 33 Operators, Multiplayer and DMZ.",
-    "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   }
 ]
