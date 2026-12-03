@@ -1177,6 +1177,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "am",
+      "gun": "mosin-nagant",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Schlager 7x",
+        "FTAC Silent Recon",
+        "Mosin K025 Barrel",
+        "XRK Clutch-LS",
+        "7.62x54mmR High Velocity"
+      ],
+      "hook": "ADS-speed rivalry hook (340 ms vs KG-7 590 ms even after its Reloaded buff), follow-up to the Dec 2 KG-7 post, full build in caption, send-to-sniper-duo; question: aggressive Mosin or slow and steady KG-7",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#mosinnagant",
+          "#warzonesniper",
+          "#warzoneloadout",
+          "#warzonemeta"
+        ],
+        "youtube": [
+          "#warzone",
+          "#mosinnagant",
+          "#shorts",
+          "#warzonesniper",
+          "#warzoneloadout"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "pm",
+      "gun": "signal-50",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FSS DES-Tac70",
+        "S50-SB Gen.2 22\"",
+        "Schlager 7x",
+        "EXP T50-S Heavy",
+        "GL Zero Drop 6"
+      ],
+      "hook": "novelty/slept-on hook (.50 cal anti-materiel rifle in 6v6, A tier), full build in caption, save-for-sniper-session; question: too slow for 6v6 or best sniper nobody uses",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#signal50",
+          "#mw4loadout",
+          "#mw4sniper",
+          "#bestclasssetup"
+        ],
+        "youtube": [
+          "#mw4",
+          "#signal50",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
