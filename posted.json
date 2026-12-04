@@ -1247,6 +1247,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "am",
+      "gun": "m4",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "16\" Highmark Barrel",
+        "45 Round Mag",
+        "5.56 NATO High Velocity"
+      ],
+      "hook": "rivalry stat hook vs the #1 Axion (594 vs 603 ms TTK at 40 m, 2.6 s vs 3.3 s reload), screenshot-send-to-duo; question: M4 or Axion as your long-range AR",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#m4",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#m4",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "pm",
+      "gun": "jak-12",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "EXP Firelite 12",
+        "XRK Rev-1200",
+        "QFL-S4.5",
+        "30 Round Drum",
+        "Mire-50 Tac Grip"
+      ],
+      "hook": "new-gun hook (MW4's first full-auto shotgun, dropped in Season 1 Reloaded, free in War on Christmas) + 30-round drum, unlock-it-this-weekend save; question: broken or nerf incoming / JAK 12 or Rezi 12",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#jak12",
+          "#mw4loadout",
+          "#season1reloaded",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#jak12",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
