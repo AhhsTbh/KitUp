@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-05",
  "score": 43,
  "components": {
   "completeness": {
@@ -24,7 +24,7 @@
   "reason": "Only one measurement source; independent agreement cannot be calculated."
  },
  "liveStatsMeasured": "2026-10-27",
- "liveStatsAgeDays": 37,
+ "liveStatsAgeDays": 39,
  "weapons": {
   "han-86": {
    "confidence": "Medium",

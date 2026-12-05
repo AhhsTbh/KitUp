@@ -1,21 +1,11 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-05",
  "trend": {
   "status": "data_unavailable",
   "days": 4,
   "reason": "Rising, Stable and Falling need at least 14 days of pick-rate history."
  },
  "weapons": {
-  "m4": {
-   "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
-  },
-  "kastov-762": {
-   "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
-  },
   "oden": {
    "status": "Recently buffed",
    "date": "2026-12-02",
@@ -30,11 +20,6 @@
    "status": "Recently buffed",
    "date": "2026-12-02",
    "patch": "Season 1 Reloaded update"
-  },
-  "ppsh-41": {
-   "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
   },
   "x58-nyx": {
    "status": "Recently buffed",
@@ -60,11 +45,6 @@
    "status": "Recently buffed",
    "date": "2026-12-02",
    "patch": "Season 1 Reloaded update"
-  },
-  "iso-nightshade": {
-   "status": "Recently buffed",
-   "date": "2026-11-19",
-   "patch": "November 19 update"
   },
   "rezi-12": {
    "status": "Recently buffed",

@@ -1992,6 +1992,20 @@
       "about": "Carbon-steel combat knife. Fast and quiet up close.",
       "apex": null,
       "photo": "images/guns/fss-carbon-edge.webp"
+    },
+    {
+      "id": "zlr-talonhawk",
+      "name": "ZLR Talonhawk",
+      "cat": "melee",
+      "unlock": 0,
+      "levels": 46,
+      "mag": null,
+      "reserve": null,
+      "rpm": null,
+      "slots": [],
+      "about": "Agile, versatile survival axe made of high-carbon steel with a reinforced handle. Hack and slash your way through close-quarters fights.",
+      "apex": null,
+      "unlockNote": "Season 1 Reloaded: earned from the free track of the War on Christmas Event Pass. Earn XP in any mode to unlock it."
     }
   ],
   "tacticals": [
