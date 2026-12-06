@@ -1387,6 +1387,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "am",
+   "gun": "x58-nyx",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "Doksa 4F 305mm",
+    "Mire-50 Tac Grip",
+    "60 Round Mag",
+    "BOK-980",
+    "Mugi HUL-73.M Stock"
+   ],
+   "hook": "double-buff slept-on hook (buffed Nov 19 and again in Reloaded, max damage range now 13.97 m, almost nobody runs it) + 60-round mag / 180 ms ADS, screenshot-for-next-drop; question: sleeper or still behind the PPSh-41",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#x58nyx",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#x58nyx",
+     "#shorts",
+     "#warzoneloadout",
+     "#mw4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "pm",
+   "gun": "vel-46",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "XRK Herder 40",
+    "VB-46 Series 11",
+    "XRK Clutch-LS",
+    "V46 R-Skel Grip",
+    "FSS Fireline Grip"
+   ],
+   "hook": "TTK-stat + top-ranked-SMG hook (258 ms up close, top SMG on most current MW4 tier lists), full build in caption, save-for-next-session; question: VEL 46 or the new JAK 12 up close",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#vel46",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#vel46",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
