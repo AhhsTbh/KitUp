@@ -1,1462 +1,1532 @@
 {
- "note": "Guns already posted or drafted for TikTok @kitup.ggs. Newest last. Do not repeat a gun+mode within 14 days.",
- "posts": [
-  {
-   "date": "2026-11-14",
-   "slot": "manual",
-   "gun": "cronen-osprey",
-   "mode": "warzone",
-   "kind": "carousel"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "manual",
-   "gun": "iso-nightshade",
-   "mode": "warzone",
-   "kind": "carousel"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "manual",
-   "gun": "vel-46",
-   "mode": "warzone",
-   "kind": "carousel"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "manual",
-   "gun": "wz55-striga",
-   "mode": "warzone",
-   "kind": "carousel"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "manual",
-   "gun": "mosin-nagant",
-   "mode": "warzone",
-   "kind": "floating"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "manual",
-   "gun": "cronen-squall",
-   "mode": "warzone",
-   "kind": "floating"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "am",
-   "gun": "cronen-osprey",
-   "mode": "warzone",
-   "kind": "floating"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "pm",
-   "gun": "hyeon-burst",
-   "mode": "multiplayer",
-   "kind": "floating"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "am",
-   "gun": "han-86",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "FSS IS300",
-    "Hanbit Lightning-7 465mm",
-    "45 Round Mag",
-    "5.56 NATO High Velocity"
-   ],
-   "hook": "level-4 unlock still meta + 650 ms TTK at 40 m stat; question: Han 86 or M4 at range",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#han86",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#han86",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "pm",
-   "gun": "m4",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "FSS IS300",
-    "FT Cannonade 7\"",
-    "FSS Tac90 Grip",
-    "Schlager STB Grip",
-    "5.56 NATO Overpressured"
-   ],
-   "hook": "patch change (Nov 13 max damage range +26%); question: buffed too hard or about right",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#m4",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#m4",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "am",
-   "gun": "kg7-vulcan",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Gauge-12 Mono",
-    "Haebang RMT762 29\"",
-    "TT G76-RP Stock",
-    "7.62x54mmR High Velocity",
-    "KT76 Light Bolt"
-   ],
-   "hook": "stat hook (835 m/s velocity + 2.6x headshot multiplier), full build listed in caption; question: best Warzone sniper, KG-7 or Astaroth .57",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#kg7vulcan",
-     "#warzoneloadout",
-     "#warzonesniper",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#kg7vulcan",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "pm",
-   "gun": "cronen-osprey",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "XRK Mil-Tac Suppressor",
-    "Cronen 56",
-    "5.56 NATO Overpressured",
-    "60 Round Mag",
-    "FSS Tac90 Grip"
-   ],
-   "hook": "unlock hook (Battle Pass tier 16 gun is already S tier) + 882 RPM / 272 ms TTK, full build listed in caption; question: next build, VEL 46 or ISO Nightshade",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#cronenosprey",
-     "#mw4loadout",
-     "#classsetup",
-     "#modernwarfare4"
-    ],
-    "youtube": [
-     "#mw4",
-     "#cronenosprey",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "am",
-   "gun": "m4",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "FSS IS300",
-    "16\" Highmark Barrel",
-    "45 Round Mag",
-    "5.56 NATO High Velocity"
-   ],
-   "hook": "no-drop-off stat hook (592 ms TTK up close vs 594 ms at 40 m); question: would you swap your Osprey for it, yes/no",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#m4",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#warzone",
-     "#m4",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "pm",
-   "gun": "kastov-762",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "FJX Ghostfire 16.3\"",
-    "Hanbit TechGrip",
-    "7.62 Soviet Overpressured",
-    "45 Round Mag 7.62",
-    "FSS Tac90 Grip"
-   ],
-   "hook": "quiet-buff hook (Nov 13: max damage range +8%, mid +5%), send-to-duo; question: too slow at 600 RPM or a sleeper",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#kastov762",
-     "#mw4loadout",
-     "#classsetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#kastov762",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "am",
-   "gun": "csg-35",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "RTR-8 Pro",
-    "40 Round Mag",
-    "Matuzek Fire-Pro",
-    "XRK Slight Stock",
-    "9mm Parabellum High Velocity"
-   ],
-   "hook": "slept-on stat hook (550 ms close-range TTK beats Striga/ISO, 1200 RPM), save-before-drop; question: CSG-35 or Striga in your SMG slot",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#csg35",
-     "#warzoneloadout",
-     "#callofduty",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#csg35",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "pm",
-   "gun": "axion",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "Matuzek S5-Brace",
-    "FSS Tac90 Grip",
-    "Matuzek Lockgrip",
-    "TA Harrow Stock",
-    "Schlager Visiv-5"
-   ],
-   "hook": "tier-debate hook (trackers split S vs A after Nov 13 buff) + 255/321 ms TTK, send-to-duo; question: S tier or A tier",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#axion",
-     "#mw4loadout",
-     "#classsetup",
-     "#modernwarfare4"
-    ],
-    "youtube": [
-     "#mw4",
-     "#axion",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "am",
-   "gun": "x58-nyx",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Doksa 4F 305mm",
-    "Mire-50 Tac Grip",
-    "60 Round Mag",
-    "BOK-980",
-    "Mugi HUL-73.M Stock"
-   ],
-   "hook": "under-the-radar hook (top-5 close range on trackers, barely talked about) + 60-round mag / 180 ms ADS, screenshot-before-drop; question: swap your ISO Nightshade for it, yes/no",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#x58nyx",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#warzone",
-     "#x58nyx",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "pm",
-   "gun": "vel-46",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "XRK Herder 40",
-    "VB-46 Series 11",
-    "XRK Clutch-LS",
-    "V46 R-Skel Grip",
-    "FSS Fireline Grip"
-   ],
-   "hook": "untouched-by-patch hook (Nov 13 buffed 21 guns, VEL 46 unchanged, still S tier) + 952 RPM / 258 ms TTK, send-to-duo; question: does the buffed ISO Nightshade finally beat it",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#vel46",
-     "#mw4loadout",
-     "#classsetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#vel46",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "am",
-   "gun": "kastov-762",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "Gauge-12 Mono",
-    "BCS-K 589mm Barrel",
-    "45 Round Mag 7.62",
-    "Hanbit Blitz v.9"
-   ],
-   "hook": "rivalry stat hook (600 ms TTK at 10 m and 40 m vs Osprey 612/625 on paper), send-to-duo; question: Kastov or Osprey",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#kastov762",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#kastov762",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "pm",
-   "gun": "kg7-vulcan",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "Ivanov QR600",
-    "TT Baem 12\"",
-    "TT Type 40 Comb",
-    "KT76 Light Bolt"
-   ],
-   "hook": "capacity hook (10-round bolt-action, top-ranked MP sniper), screenshot; question: quickscope or hardscope (playstyle, not gun-vs-gun)",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#kg7vulcan",
-     "#mw4loadout",
-     "#quickscope",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#kg7vulcan",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "am",
-   "gun": "axion",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "FSS IS300",
-    "SA DMN-L 30\"",
-    "40 Round Mag",
-    "TA Harrow Stock"
-   ],
-   "hook": "under-rated sleeper hook (MP favourite nobody runs in Warzone) + 595/603 ms TTK at 10/40 m, 40-round mag, try-it-next-drop; question: Axion or Osprey for long range",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#axion",
-     "#warzoneloadout",
-     "#bestclasssetup",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#axion",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "pm",
-   "gun": "iso-nightshade",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "XRK Herder 40",
-    "ZLR Carbon-900",
-    "FSS Tac90 Grip",
-    "Demo STP-1",
-    "Schlager Visiv-5"
-   ],
-   "hook": "S-tier + patch hook (Nov 19: max damage range +12%), 260 ms TTK up close, save-it; question: ISO Nightshade or VEL 46 as the #1 MW4 SMG",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#isonightshade",
-     "#mw4loadout",
-     "#classsetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#isonightshade",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "am",
-   "gun": "ppsh-41",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "ZLR Type C",
-    "Full Port Comp",
-    "TT Banseok-24N",
-    "Mire-50 Tac Grip",
-    "MT-L5 Jinhwa"
-   ],
-   "hook": "buff-count hook (buffed 3 times this season, Nov 19 max damage 18 to 19) + 71-round drum / 1110 RPM, screenshot-for-next-drop; question: replace your VEL 46 or still a meme",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#ppsh41",
-     "#warzoneloadout",
-     "#codloadouts",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#ppsh41",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "pm",
-   "gun": "patriot-xmr",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "EXP Undertow Gen. 2",
-    "EXP TR-Wrap",
-    "7.62 NATO Overpressured",
-    "35 Round Mag",
-    "FSS Tac90 Grip"
-   ],
-   "hook": "stat-shock hook (279 ms TTK up close from an AR) + buffed Nov 5/13/19, send-to-duo; question: post the Apex (Volt) version next, yes/no",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#patriotxmr",
-     "#mw4loadout",
-     "#codloadouts",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#patriotxmr",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "am",
-   "gun": "hyeon-burst",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "FSS IS300",
-    "Mugi Seungri-0P 609mm",
-    "HYN-Meipeul",
-    "6.8x43mm High Velocity"
-   ],
-   "hook": "patch-buff hook (Nov 19: max damage range +27%) + 930 m/s velocity, burst-in-a-full-auto-meta angle, screenshot-before-drop; question: burst or full-auto at long range (playstyle)",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#hyeonburst",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#warzone",
-     "#hyeonburst",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "pm",
-   "gun": "wz55-striga",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "FTAC Silent Recon",
-    "ZLR Type C",
-    "Striga Wood Grip",
-    "9mm Makarov Overpressured",
-    "35 Round Mag"
-   ],
-   "hook": "stealth-stat hook (suppressed, grip halves flinch, 96 ms sprint-to-fire) + Nov 13 range buff (+22%), send-to-duo; question: suppressor on or off for SMGs (playstyle)",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#wz55striga",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#wz55striga",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "am",
-   "gun": "patriot-xmr",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "EXP Undertow Gen. 2",
-    "SO 898F 19\"",
-    "50 Round Drum Mag",
-    "Hanbit B56T-L9"
-   ],
-   "hook": "fastest-TTK stat hook (558 ms up close, lowest AR TTK in our Warzone data) + 50-round drum, add-to-loadout-drop; question: Patriot XMR or Cronen Osprey as your long-range AR",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#patriotxmr",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#patriotxmr",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "pm",
-   "gun": "oden",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "TV Multical-77",
-    "NXK-9F Comb",
-    "12.7x55mm Overpressured",
-    "30 Round Mag",
-    "FSS Tac90 Grip"
-   ],
-   "hook": "no-drop-off stat hook (290 ms up close vs 291 ms mid range, 413 RPM), Thanksgiving Duty Roster grind angle, save-it; question: is the Oden a 2-tap monster or too slow at 413 RPM",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#oden",
-     "#mw4loadout",
-     "#classsetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#oden",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "am",
-   "gun": "iso-nightshade",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "ZLR Mag-Z 9",
-    "40 Round Mag",
-    "Demo STP-1",
-    "EXP G2-44 Stock",
-    "9mm Parabellum High Velocity"
-   ],
-   "hook": "search-first keyword hook (best ISO Nightshade loadout Warzone) + 923 RPM / 175 ms ADS stat, Black Friday drop angle, send-to-duo; question: ISO Nightshade or WZ.55 Striga up close",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#isonightshade",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4season1"
-    ],
-    "youtube": [
-     "#warzone",
-     "#isonightshade",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "pm",
-   "gun": "mosin-nagant",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "762 Dozor Barrel",
-    "XRK Clutch-LS",
-    "TV-Light 7-Bolt",
-    "Lockwood Eagle Stock"
-   ],
-   "hook": "patch-rework hook (Nov 19: max damage range 15 m to 43 m) + one-shot up close, screenshot-before-Reloaded; question: broken or skill weapon / nerf before Season 1 Reloaded",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#mosinnagant",
-     "#mw4loadout",
-     "#classsetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#mosinnagant",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "am",
-   "gun": "vel-46",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "TA TacPro-56",
-    "RV-B v2 Barrel",
-    "FSS Fireline Grip",
-    "EXP U-Turn Stock",
-    "4.6x30mm High Velocity"
-   ],
-   "hook": "rivalry stat hook (VEL 46 567 ms vs ISO Nightshade 585 ms TTK up close, day after the ISO post), full build in caption, send-to-duo; question: long-range pairing, Osprey or M4",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#vel46",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#warzone",
-     "#vel46",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "pm",
-   "gun": "ppsh-41",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "FTAC Silent Recon",
-    "Hanbit RDR-Tiger 50-XL",
-    "53 Round Mag",
-    "Schlager Visiv-5",
-    "7.62 Tokarev Frangible"
-   ],
-   "hook": "spec-stack hook (1110 RPM + 53-round mag + suppressed) + Nov 19 damage buff, full build in caption, screenshot-for-tonight; question: rate it 1-10",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#ppsh41",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#codseason1"
-    ],
-    "youtube": [
-     "#mw4",
-     "#ppsh41",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "slot": "am",
-   "gun": "wz55-striga",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "ZLR Type C",
-    "FTAC Silent Recon",
-    "GW Sender 500",
-    "50 Round Drum Mag",
-    "Wire Stock"
-   ],
-   "hook": "patch-buff + rank hook (Nov 13: max damage range +22%, #1 close range on most trackers) + 617 ms TTK / 96 ms sprint-to-fire, screenshot-send-to-duo; question: Striga or VEL 46 up close",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#wz55striga",
-     "#warzoneloadout",
-     "#codloadouts",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#wz55striga",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "slot": "pm",
-   "gun": "han-86",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "HAN 86 Silenced 413mm",
-    "ZLR Type C",
-    "FTAC Griplord 80",
-    "5.56 NATO Overpressured",
-    "FSS Tac90 Grip"
-   ],
-   "hook": "slept-on comeback hook (off the radar since launch, Nov 13 max damage range to 32 m) + silenced barrel frees the muzzle slot, save-for-tonight; question: Han 86 or Cronen Osprey as your MP AR",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#han86",
-     "#mw4loadout",
-     "#classsetup",
-     "#modernwarfare4"
-    ],
-    "youtube": [
-     "#mw4",
-     "#han86",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "slot": "am",
-   "gun": "cronen-osprey",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Locus PX3 Canted",
-    "FSS IS300",
-    "IO-556 Tac 18\"",
-    "FSS Fireline Grip",
-    "60 Round Mag"
-   ],
-   "hook": "consensus-#1 stat hook (only 13 ms slower at 40 m than up close: 612 vs 625 ms) + full build in caption, screenshot-send-to-duo; question: nerf it next update or leave it alone",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#cronenosprey",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#cronenosprey",
-     "#warzoneloadout",
-     "#shorts",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "slot": "pm",
-   "gun": "hyeon-burst",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "apex": true,
-   "build": [
-    "FSS IS40",
-    "Mugi Ingoem 559mm",
-    "FSS Tac90 Grip",
-    "HVY-80 Stockpad",
-    "SZ Gen.6 PEQ"
-   ],
-   "hook": "nerf-paradox hook (Hyperburst Apex max damage 30 to 23 on Nov 5, top build still runs it) + full build with Apex, save-for-tonight; question: still worth the Hyperburst after the nerf, yes/no",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#hyeonburst",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#hyeonburst",
-     "#mw4loadout",
-     "#shorts",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "slot": "am",
-   "gun": "han-86",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "FSS IS300",
-    "Hanbit Lightning-7 465mm",
-    "45 Round Mag",
-    "5.56 NATO High Velocity"
-   ],
-   "hook": "2-ms drop-off stat hook (648 ms at 10 m vs 650 ms at 40 m), full build in caption, screenshot-before-drop; question: Han 86 or Kastov 762 as your long-range AR",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#han86",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#warzone",
-     "#han86",
-     "#warzoneloadout",
-     "#shorts",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "slot": "pm",
-   "gun": "m4",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "FSS IS300",
-    "FT Cannonade 7\"",
-    "FSS Tac90 Grip",
-    "Schlager STB Grip",
-    "45 Round Mag"
-   ],
-   "hook": "quiet-buff hook (Nov 19 headshot multiplier 1.3 to 1.35) + 296 ms TTK up close, full build in caption, save-and-send-before-Reloaded; question: M4 or Hyeon Burst as the best MW4 AR",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#m4",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#mw4season1"
-    ],
-    "youtube": [
-     "#mw4",
-     "#m4",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "am",
-   "gun": "kg7-vulcan",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Gauge-12 Mono",
-    "Haebang RMT762 29\"",
-    "TT G76-RP Stock",
-    "7.62x54mmR High Velocity",
-    "KT76 Light Bolt"
-   ],
-   "hook": "Reloaded-day hook (Season 1 Reloaded drops today, KG-7 still #1 sniper) + 835 m/s / 2.6x headshot stats, screenshot-send-to-sniper-duo; question: KG-7 or Mosin-Nagant for your sniper slot",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#kg7vulcan",
-     "#warzonesniper",
-     "#warzoneloadout",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#kg7vulcan",
-     "#shorts",
-     "#warzonesniper",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "pm",
-   "gun": "cronen-osprey",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "XRK Mil-Tac Suppressor",
-    "Cronen 56",
-    "5.56 NATO Overpressured",
-    "60 Round Mag",
-    "FSS Tac90 Grip"
-   ],
-   "hook": "TTK-at-range stat hook (272 ms up close, 311 ms mid range) + fully suppressed 60-round build, save-for-new-Reloaded-maps; question: Osprey or Kastov 762 for your main AR",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#cronenosprey",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#mw4season1"
-    ],
-    "youtube": [
-     "#mw4",
-     "#cronenosprey",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "am",
-   "gun": "mosin-nagant",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Schlager 7x",
-    "FTAC Silent Recon",
-    "Mosin K025 Barrel",
-    "XRK Clutch-LS",
-    "7.62x54mmR High Velocity"
-   ],
-   "hook": "ADS-speed rivalry hook (340 ms vs KG-7 590 ms even after its Reloaded buff), follow-up to the Dec 2 KG-7 post, full build in caption, send-to-sniper-duo; question: aggressive Mosin or slow and steady KG-7",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#mosinnagant",
-     "#warzonesniper",
-     "#warzoneloadout",
-     "#warzonemeta"
-    ],
-    "youtube": [
-     "#warzone",
-     "#mosinnagant",
-     "#shorts",
-     "#warzonesniper",
-     "#warzoneloadout"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "pm",
-   "gun": "signal-50",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "FSS DES-Tac70",
-    "S50-SB Gen.2 22\"",
-    "Schlager 7x",
-    "EXP T50-S Heavy",
-    "GL Zero Drop 6"
-   ],
-   "hook": "novelty/slept-on hook (.50 cal anti-materiel rifle in 6v6, A tier), full build in caption, save-for-sniper-session; question: too slow for 6v6 or best sniper nobody uses",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#signal50",
-     "#mw4loadout",
-     "#mw4sniper",
-     "#bestclasssetup"
-    ],
-    "youtube": [
-     "#mw4",
-     "#signal50",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "am",
-   "gun": "m4",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Cronen R808",
-    "FSS IS300",
-    "16\" Highmark Barrel",
-    "45 Round Mag",
-    "5.56 NATO High Velocity"
-   ],
-   "hook": "rivalry stat hook vs the #1 Axion (594 vs 603 ms TTK at 40 m, 2.6 s vs 3.3 s reload), screenshot-send-to-duo; question: M4 or Axion as your long-range AR",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#m4",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#m4",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "pm",
-   "gun": "jak-12",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "EXP Firelite 12",
-    "XRK Rev-1200",
-    "QFL-S4.5",
-    "30 Round Drum",
-    "Mire-50 Tac Grip"
-   ],
-   "hook": "new-gun hook (MW4's first full-auto shotgun, dropped in Season 1 Reloaded, free in War on Christmas) + 30-round drum, unlock-it-this-weekend save; question: broken or nerf incoming / JAK 12 or Rezi 12",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#jak12",
-     "#mw4loadout",
-     "#season1reloaded",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#jak12",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "am",
-   "gun": "csg-35",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "RTR-8 Pro",
-    "40 Round Mag",
-    "Matuzek Fire-Pro",
-    "XRK Slight Stock",
-    "9mm Parabellum High Velocity"
-   ],
-   "hook": "patch-buff hook (buffed again in Season 1 Reloaded: more close-range damage and range) + chasing-the-PPSh rivalry + 550 ms TTK at 1200 RPM, screenshot-send-to-duo; question: better than the PPSh now, yes/no",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#csg35",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#csg35",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "pm",
-   "gun": "axion",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "Matuzek S5-Brace",
-    "FSS Tac90 Grip",
-    "Matuzek Lockgrip",
-    "40 Round Mag",
-    "Schlager Visiv-5"
-   ],
-   "hook": "patch-number hook (Reloaded max damage range 24.89 m to 29.21 m) on the consensus #1 MP gun, save-for-next-session; question: open call-out, drop the gun that beats it",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#axion",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#modernwarfare4"
-    ],
-    "youtube": [
-     "#mw4",
-     "#axion",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "am",
-   "gun": "x58-nyx",
-   "mode": "warzone",
-   "kind": "floating",
-   "build": [
-    "Doksa 4F 305mm",
-    "Mire-50 Tac Grip",
-    "60 Round Mag",
-    "BOK-980",
-    "Mugi HUL-73.M Stock"
-   ],
-   "hook": "double-buff slept-on hook (buffed Nov 19 and again in Reloaded, max damage range now 13.97 m, almost nobody runs it) + 60-round mag / 180 ms ADS, screenshot-for-next-drop; question: sleeper or still behind the PPSh-41",
-   "hashtags": {
-    "tiktok": [
-     "#warzone",
-     "#x58nyx",
-     "#warzoneloadout",
-     "#warzonemeta",
-     "#mw4"
-    ],
-    "youtube": [
-     "#warzone",
-     "#x58nyx",
-     "#shorts",
-     "#warzoneloadout",
-     "#mw4"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "pm",
-   "gun": "vel-46",
-   "mode": "multiplayer",
-   "kind": "floating",
-   "build": [
-    "XRK Herder 40",
-    "VB-46 Series 11",
-    "XRK Clutch-LS",
-    "V46 R-Skel Grip",
-    "FSS Fireline Grip"
-   ],
-   "hook": "TTK-stat + top-ranked-SMG hook (258 ms up close, top SMG on most current MW4 tier lists), full build in caption, save-for-next-session; question: VEL 46 or the new JAK 12 up close",
-   "hashtags": {
-    "tiktok": [
-     "#mw4",
-     "#vel46",
-     "#mw4loadout",
-     "#bestclasssetup",
-     "#callofduty"
-    ],
-    "youtube": [
-     "#mw4",
-     "#vel46",
-     "#shorts",
-     "#mw4loadout",
-     "#callofduty"
-    ]
-   },
-   "networks": [
-    "tiktok",
-    "youtube"
-   ]
-  }
- ]
+  "note": "Guns already posted or drafted for TikTok @kitup.ggs. Newest last. Do not repeat a gun+mode within 14 days.",
+  "posts": [
+    {
+      "date": "2026-11-14",
+      "slot": "manual",
+      "gun": "cronen-osprey",
+      "mode": "warzone",
+      "kind": "carousel"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "manual",
+      "gun": "iso-nightshade",
+      "mode": "warzone",
+      "kind": "carousel"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "manual",
+      "gun": "vel-46",
+      "mode": "warzone",
+      "kind": "carousel"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "manual",
+      "gun": "wz55-striga",
+      "mode": "warzone",
+      "kind": "carousel"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "manual",
+      "gun": "mosin-nagant",
+      "mode": "warzone",
+      "kind": "floating"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "manual",
+      "gun": "cronen-squall",
+      "mode": "warzone",
+      "kind": "floating"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "am",
+      "gun": "cronen-osprey",
+      "mode": "warzone",
+      "kind": "floating"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "pm",
+      "gun": "hyeon-burst",
+      "mode": "multiplayer",
+      "kind": "floating"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "am",
+      "gun": "han-86",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "Hanbit Lightning-7 465mm",
+        "45 Round Mag",
+        "5.56 NATO High Velocity"
+      ],
+      "hook": "level-4 unlock still meta + 650 ms TTK at 40 m stat; question: Han 86 or M4 at range",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#han86",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#han86",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "pm",
+      "gun": "m4",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FSS IS300",
+        "FT Cannonade 7\"",
+        "FSS Tac90 Grip",
+        "Schlager STB Grip",
+        "5.56 NATO Overpressured"
+      ],
+      "hook": "patch change (Nov 13 max damage range +26%); question: buffed too hard or about right",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#m4",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#m4",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "am",
+      "gun": "kg7-vulcan",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Gauge-12 Mono",
+        "Haebang RMT762 29\"",
+        "TT G76-RP Stock",
+        "7.62x54mmR High Velocity",
+        "KT76 Light Bolt"
+      ],
+      "hook": "stat hook (835 m/s velocity + 2.6x headshot multiplier), full build listed in caption; question: best Warzone sniper, KG-7 or Astaroth .57",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#kg7vulcan",
+          "#warzoneloadout",
+          "#warzonesniper",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#kg7vulcan",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "pm",
+      "gun": "cronen-osprey",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Mil-Tac Suppressor",
+        "Cronen 56",
+        "5.56 NATO Overpressured",
+        "60 Round Mag",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "unlock hook (Battle Pass tier 16 gun is already S tier) + 882 RPM / 272 ms TTK, full build listed in caption; question: next build, VEL 46 or ISO Nightshade",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#cronenosprey",
+          "#mw4loadout",
+          "#classsetup",
+          "#modernwarfare4"
+        ],
+        "youtube": [
+          "#mw4",
+          "#cronenosprey",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "am",
+      "gun": "m4",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "16\" Highmark Barrel",
+        "45 Round Mag",
+        "5.56 NATO High Velocity"
+      ],
+      "hook": "no-drop-off stat hook (592 ms TTK up close vs 594 ms at 40 m); question: would you swap your Osprey for it, yes/no",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#m4",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#m4",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "pm",
+      "gun": "kastov-762",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FJX Ghostfire 16.3\"",
+        "Hanbit TechGrip",
+        "7.62 Soviet Overpressured",
+        "45 Round Mag 7.62",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "quiet-buff hook (Nov 13: max damage range +8%, mid +5%), send-to-duo; question: too slow at 600 RPM or a sleeper",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#kastov762",
+          "#mw4loadout",
+          "#classsetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#kastov762",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "am",
+      "gun": "csg-35",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "RTR-8 Pro",
+        "40 Round Mag",
+        "Matuzek Fire-Pro",
+        "XRK Slight Stock",
+        "9mm Parabellum High Velocity"
+      ],
+      "hook": "slept-on stat hook (550 ms close-range TTK beats Striga/ISO, 1200 RPM), save-before-drop; question: CSG-35 or Striga in your SMG slot",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#csg35",
+          "#warzoneloadout",
+          "#callofduty",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#csg35",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "pm",
+      "gun": "axion",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Matuzek S5-Brace",
+        "FSS Tac90 Grip",
+        "Matuzek Lockgrip",
+        "TA Harrow Stock",
+        "Schlager Visiv-5"
+      ],
+      "hook": "tier-debate hook (trackers split S vs A after Nov 13 buff) + 255/321 ms TTK, send-to-duo; question: S tier or A tier",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#axion",
+          "#mw4loadout",
+          "#classsetup",
+          "#modernwarfare4"
+        ],
+        "youtube": [
+          "#mw4",
+          "#axion",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "am",
+      "gun": "x58-nyx",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Doksa 4F 305mm",
+        "Mire-50 Tac Grip",
+        "60 Round Mag",
+        "BOK-980",
+        "Mugi HUL-73.M Stock"
+      ],
+      "hook": "under-the-radar hook (top-5 close range on trackers, barely talked about) + 60-round mag / 180 ms ADS, screenshot-before-drop; question: swap your ISO Nightshade for it, yes/no",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#x58nyx",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#x58nyx",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "pm",
+      "gun": "vel-46",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Herder 40",
+        "VB-46 Series 11",
+        "XRK Clutch-LS",
+        "V46 R-Skel Grip",
+        "FSS Fireline Grip"
+      ],
+      "hook": "untouched-by-patch hook (Nov 13 buffed 21 guns, VEL 46 unchanged, still S tier) + 952 RPM / 258 ms TTK, send-to-duo; question: does the buffed ISO Nightshade finally beat it",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#vel46",
+          "#mw4loadout",
+          "#classsetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#vel46",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "am",
+      "gun": "kastov-762",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "Gauge-12 Mono",
+        "BCS-K 589mm Barrel",
+        "45 Round Mag 7.62",
+        "Hanbit Blitz v.9"
+      ],
+      "hook": "rivalry stat hook (600 ms TTK at 10 m and 40 m vs Osprey 612/625 on paper), send-to-duo; question: Kastov or Osprey",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#kastov762",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#kastov762",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "pm",
+      "gun": "kg7-vulcan",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "Ivanov QR600",
+        "TT Baem 12\"",
+        "TT Type 40 Comb",
+        "KT76 Light Bolt"
+      ],
+      "hook": "capacity hook (10-round bolt-action, top-ranked MP sniper), screenshot; question: quickscope or hardscope (playstyle, not gun-vs-gun)",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#kg7vulcan",
+          "#mw4loadout",
+          "#quickscope",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#kg7vulcan",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "am",
+      "gun": "axion",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "SA DMN-L 30\"",
+        "40 Round Mag",
+        "TA Harrow Stock"
+      ],
+      "hook": "under-rated sleeper hook (MP favourite nobody runs in Warzone) + 595/603 ms TTK at 10/40 m, 40-round mag, try-it-next-drop; question: Axion or Osprey for long range",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#axion",
+          "#warzoneloadout",
+          "#bestclasssetup",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#axion",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "pm",
+      "gun": "iso-nightshade",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Herder 40",
+        "ZLR Carbon-900",
+        "FSS Tac90 Grip",
+        "Demo STP-1",
+        "Schlager Visiv-5"
+      ],
+      "hook": "S-tier + patch hook (Nov 19: max damage range +12%), 260 ms TTK up close, save-it; question: ISO Nightshade or VEL 46 as the #1 MW4 SMG",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#isonightshade",
+          "#mw4loadout",
+          "#classsetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#isonightshade",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "am",
+      "gun": "ppsh-41",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "ZLR Type C",
+        "Full Port Comp",
+        "TT Banseok-24N",
+        "Mire-50 Tac Grip",
+        "MT-L5 Jinhwa"
+      ],
+      "hook": "buff-count hook (buffed 3 times this season, Nov 19 max damage 18 to 19) + 71-round drum / 1110 RPM, screenshot-for-next-drop; question: replace your VEL 46 or still a meme",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#ppsh41",
+          "#warzoneloadout",
+          "#codloadouts",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#ppsh41",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "pm",
+      "gun": "patriot-xmr",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "EXP Undertow Gen. 2",
+        "EXP TR-Wrap",
+        "7.62 NATO Overpressured",
+        "35 Round Mag",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "stat-shock hook (279 ms TTK up close from an AR) + buffed Nov 5/13/19, send-to-duo; question: post the Apex (Volt) version next, yes/no",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#patriotxmr",
+          "#mw4loadout",
+          "#codloadouts",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#patriotxmr",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "am",
+      "gun": "hyeon-burst",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "Mugi Seungri-0P 609mm",
+        "HYN-Meipeul",
+        "6.8x43mm High Velocity"
+      ],
+      "hook": "patch-buff hook (Nov 19: max damage range +27%) + 930 m/s velocity, burst-in-a-full-auto-meta angle, screenshot-before-drop; question: burst or full-auto at long range (playstyle)",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#hyeonburst",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#hyeonburst",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "pm",
+      "gun": "wz55-striga",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FTAC Silent Recon",
+        "ZLR Type C",
+        "Striga Wood Grip",
+        "9mm Makarov Overpressured",
+        "35 Round Mag"
+      ],
+      "hook": "stealth-stat hook (suppressed, grip halves flinch, 96 ms sprint-to-fire) + Nov 13 range buff (+22%), send-to-duo; question: suppressor on or off for SMGs (playstyle)",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#wz55striga",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#wz55striga",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "am",
+      "gun": "patriot-xmr",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "EXP Undertow Gen. 2",
+        "SO 898F 19\"",
+        "50 Round Drum Mag",
+        "Hanbit B56T-L9"
+      ],
+      "hook": "fastest-TTK stat hook (558 ms up close, lowest AR TTK in our Warzone data) + 50-round drum, add-to-loadout-drop; question: Patriot XMR or Cronen Osprey as your long-range AR",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#patriotxmr",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#patriotxmr",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "pm",
+      "gun": "oden",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "TV Multical-77",
+        "NXK-9F Comb",
+        "12.7x55mm Overpressured",
+        "30 Round Mag",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "no-drop-off stat hook (290 ms up close vs 291 ms mid range, 413 RPM), Thanksgiving Duty Roster grind angle, save-it; question: is the Oden a 2-tap monster or too slow at 413 RPM",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#oden",
+          "#mw4loadout",
+          "#classsetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#oden",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "am",
+      "gun": "iso-nightshade",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "ZLR Mag-Z 9",
+        "40 Round Mag",
+        "Demo STP-1",
+        "EXP G2-44 Stock",
+        "9mm Parabellum High Velocity"
+      ],
+      "hook": "search-first keyword hook (best ISO Nightshade loadout Warzone) + 923 RPM / 175 ms ADS stat, Black Friday drop angle, send-to-duo; question: ISO Nightshade or WZ.55 Striga up close",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#isonightshade",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4season1"
+        ],
+        "youtube": [
+          "#warzone",
+          "#isonightshade",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "pm",
+      "gun": "mosin-nagant",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "762 Dozor Barrel",
+        "XRK Clutch-LS",
+        "TV-Light 7-Bolt",
+        "Lockwood Eagle Stock"
+      ],
+      "hook": "patch-rework hook (Nov 19: max damage range 15 m to 43 m) + one-shot up close, screenshot-before-Reloaded; question: broken or skill weapon / nerf before Season 1 Reloaded",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#mosinnagant",
+          "#mw4loadout",
+          "#classsetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#mosinnagant",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "am",
+      "gun": "vel-46",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "TA TacPro-56",
+        "RV-B v2 Barrel",
+        "FSS Fireline Grip",
+        "EXP U-Turn Stock",
+        "4.6x30mm High Velocity"
+      ],
+      "hook": "rivalry stat hook (VEL 46 567 ms vs ISO Nightshade 585 ms TTK up close, day after the ISO post), full build in caption, send-to-duo; question: long-range pairing, Osprey or M4",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#vel46",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#vel46",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "pm",
+      "gun": "ppsh-41",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FTAC Silent Recon",
+        "Hanbit RDR-Tiger 50-XL",
+        "53 Round Mag",
+        "Schlager Visiv-5",
+        "7.62 Tokarev Frangible"
+      ],
+      "hook": "spec-stack hook (1110 RPM + 53-round mag + suppressed) + Nov 19 damage buff, full build in caption, screenshot-for-tonight; question: rate it 1-10",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#ppsh41",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#codseason1"
+        ],
+        "youtube": [
+          "#mw4",
+          "#ppsh41",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "am",
+      "gun": "wz55-striga",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "ZLR Type C",
+        "FTAC Silent Recon",
+        "GW Sender 500",
+        "50 Round Drum Mag",
+        "Wire Stock"
+      ],
+      "hook": "patch-buff + rank hook (Nov 13: max damage range +22%, #1 close range on most trackers) + 617 ms TTK / 96 ms sprint-to-fire, screenshot-send-to-duo; question: Striga or VEL 46 up close",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#wz55striga",
+          "#warzoneloadout",
+          "#codloadouts",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#wz55striga",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "pm",
+      "gun": "han-86",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "HAN 86 Silenced 413mm",
+        "ZLR Type C",
+        "FTAC Griplord 80",
+        "5.56 NATO Overpressured",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "slept-on comeback hook (off the radar since launch, Nov 13 max damage range to 32 m) + silenced barrel frees the muzzle slot, save-for-tonight; question: Han 86 or Cronen Osprey as your MP AR",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#han86",
+          "#mw4loadout",
+          "#classsetup",
+          "#modernwarfare4"
+        ],
+        "youtube": [
+          "#mw4",
+          "#han86",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "am",
+      "gun": "cronen-osprey",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Locus PX3 Canted",
+        "FSS IS300",
+        "IO-556 Tac 18\"",
+        "FSS Fireline Grip",
+        "60 Round Mag"
+      ],
+      "hook": "consensus-#1 stat hook (only 13 ms slower at 40 m than up close: 612 vs 625 ms) + full build in caption, screenshot-send-to-duo; question: nerf it next update or leave it alone",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#cronenosprey",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#cronenosprey",
+          "#warzoneloadout",
+          "#shorts",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "pm",
+      "gun": "hyeon-burst",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "apex": true,
+      "build": [
+        "FSS IS40",
+        "Mugi Ingoem 559mm",
+        "FSS Tac90 Grip",
+        "HVY-80 Stockpad",
+        "SZ Gen.6 PEQ"
+      ],
+      "hook": "nerf-paradox hook (Hyperburst Apex max damage 30 to 23 on Nov 5, top build still runs it) + full build with Apex, save-for-tonight; question: still worth the Hyperburst after the nerf, yes/no",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#hyeonburst",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#hyeonburst",
+          "#mw4loadout",
+          "#shorts",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "am",
+      "gun": "han-86",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "Hanbit Lightning-7 465mm",
+        "45 Round Mag",
+        "5.56 NATO High Velocity"
+      ],
+      "hook": "2-ms drop-off stat hook (648 ms at 10 m vs 650 ms at 40 m), full build in caption, screenshot-before-drop; question: Han 86 or Kastov 762 as your long-range AR",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#han86",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#han86",
+          "#warzoneloadout",
+          "#shorts",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "pm",
+      "gun": "m4",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FSS IS300",
+        "FT Cannonade 7\"",
+        "FSS Tac90 Grip",
+        "Schlager STB Grip",
+        "45 Round Mag"
+      ],
+      "hook": "quiet-buff hook (Nov 19 headshot multiplier 1.3 to 1.35) + 296 ms TTK up close, full build in caption, save-and-send-before-Reloaded; question: M4 or Hyeon Burst as the best MW4 AR",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#m4",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#mw4season1"
+        ],
+        "youtube": [
+          "#mw4",
+          "#m4",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "am",
+      "gun": "kg7-vulcan",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Gauge-12 Mono",
+        "Haebang RMT762 29\"",
+        "TT G76-RP Stock",
+        "7.62x54mmR High Velocity",
+        "KT76 Light Bolt"
+      ],
+      "hook": "Reloaded-day hook (Season 1 Reloaded drops today, KG-7 still #1 sniper) + 835 m/s / 2.6x headshot stats, screenshot-send-to-sniper-duo; question: KG-7 or Mosin-Nagant for your sniper slot",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#kg7vulcan",
+          "#warzonesniper",
+          "#warzoneloadout",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#kg7vulcan",
+          "#shorts",
+          "#warzonesniper",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "pm",
+      "gun": "cronen-osprey",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Mil-Tac Suppressor",
+        "Cronen 56",
+        "5.56 NATO Overpressured",
+        "60 Round Mag",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "TTK-at-range stat hook (272 ms up close, 311 ms mid range) + fully suppressed 60-round build, save-for-new-Reloaded-maps; question: Osprey or Kastov 762 for your main AR",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#cronenosprey",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#mw4season1"
+        ],
+        "youtube": [
+          "#mw4",
+          "#cronenosprey",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "am",
+      "gun": "mosin-nagant",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Schlager 7x",
+        "FTAC Silent Recon",
+        "Mosin K025 Barrel",
+        "XRK Clutch-LS",
+        "7.62x54mmR High Velocity"
+      ],
+      "hook": "ADS-speed rivalry hook (340 ms vs KG-7 590 ms even after its Reloaded buff), follow-up to the Dec 2 KG-7 post, full build in caption, send-to-sniper-duo; question: aggressive Mosin or slow and steady KG-7",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#mosinnagant",
+          "#warzonesniper",
+          "#warzoneloadout",
+          "#warzonemeta"
+        ],
+        "youtube": [
+          "#warzone",
+          "#mosinnagant",
+          "#shorts",
+          "#warzonesniper",
+          "#warzoneloadout"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "pm",
+      "gun": "signal-50",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "FSS DES-Tac70",
+        "S50-SB Gen.2 22\"",
+        "Schlager 7x",
+        "EXP T50-S Heavy",
+        "GL Zero Drop 6"
+      ],
+      "hook": "novelty/slept-on hook (.50 cal anti-materiel rifle in 6v6, A tier), full build in caption, save-for-sniper-session; question: too slow for 6v6 or best sniper nobody uses",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#signal50",
+          "#mw4loadout",
+          "#mw4sniper",
+          "#bestclasssetup"
+        ],
+        "youtube": [
+          "#mw4",
+          "#signal50",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "am",
+      "gun": "m4",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "FSS IS300",
+        "16\" Highmark Barrel",
+        "45 Round Mag",
+        "5.56 NATO High Velocity"
+      ],
+      "hook": "rivalry stat hook vs the #1 Axion (594 vs 603 ms TTK at 40 m, 2.6 s vs 3.3 s reload), screenshot-send-to-duo; question: M4 or Axion as your long-range AR",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#m4",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#m4",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "pm",
+      "gun": "jak-12",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "EXP Firelite 12",
+        "XRK Rev-1200",
+        "QFL-S4.5",
+        "30 Round Drum",
+        "Mire-50 Tac Grip"
+      ],
+      "hook": "new-gun hook (MW4's first full-auto shotgun, dropped in Season 1 Reloaded, free in War on Christmas) + 30-round drum, unlock-it-this-weekend save; question: broken or nerf incoming / JAK 12 or Rezi 12",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#jak12",
+          "#mw4loadout",
+          "#season1reloaded",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#jak12",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "am",
+      "gun": "csg-35",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "RTR-8 Pro",
+        "40 Round Mag",
+        "Matuzek Fire-Pro",
+        "XRK Slight Stock",
+        "9mm Parabellum High Velocity"
+      ],
+      "hook": "patch-buff hook (buffed again in Season 1 Reloaded: more close-range damage and range) + chasing-the-PPSh rivalry + 550 ms TTK at 1200 RPM, screenshot-send-to-duo; question: better than the PPSh now, yes/no",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#csg35",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#csg35",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "pm",
+      "gun": "axion",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Matuzek S5-Brace",
+        "FSS Tac90 Grip",
+        "Matuzek Lockgrip",
+        "40 Round Mag",
+        "Schlager Visiv-5"
+      ],
+      "hook": "patch-number hook (Reloaded max damage range 24.89 m to 29.21 m) on the consensus #1 MP gun, save-for-next-session; question: open call-out, drop the gun that beats it",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#axion",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#modernwarfare4"
+        ],
+        "youtube": [
+          "#mw4",
+          "#axion",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "am",
+      "gun": "x58-nyx",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Doksa 4F 305mm",
+        "Mire-50 Tac Grip",
+        "60 Round Mag",
+        "BOK-980",
+        "Mugi HUL-73.M Stock"
+      ],
+      "hook": "double-buff slept-on hook (buffed Nov 19 and again in Reloaded, max damage range now 13.97 m, almost nobody runs it) + 60-round mag / 180 ms ADS, screenshot-for-next-drop; question: sleeper or still behind the PPSh-41",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#x58nyx",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#x58nyx",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "pm",
+      "gun": "vel-46",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Herder 40",
+        "VB-46 Series 11",
+        "XRK Clutch-LS",
+        "V46 R-Skel Grip",
+        "FSS Fireline Grip"
+      ],
+      "hook": "TTK-stat + top-ranked-SMG hook (258 ms up close, top SMG on most current MW4 tier lists), full build in caption, save-for-next-session; question: VEL 46 or the new JAK 12 up close",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#vel46",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#vel46",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "am",
+      "gun": "cronen-squall",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "EXP Undertow Gen. 2",
+        "FJX Sypher 27\"",
+        "30 Round Mag",
+        "6.8 Wrath High Velocity"
+      ],
+      "hook": "quiet-patch-buff hook (Reloaded: max damage 28 to 29, headshot 1.35x to 1.45x, almost nobody noticed) + 910 m/s suppressed build, full build in caption, screenshot-for-next-drop; question: rate the build 1-10 after the buff",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#cronensquall",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#season1reloaded"
+        ],
+        "youtube": [
+          "#warzone",
+          "#cronensquall",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "pm",
+      "gun": "kg7-vulcan",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Ivanov QR600",
+        "TT Baem 12\"",
+        "Schlager 7x",
+        "Bruen KG-7 Mk. IV",
+        "TT Type 40 Comb"
+      ],
+      "hook": "top-ranked-sniper + 550 ms ADS stat hook, full build in caption, save-for-sniper-session; question: too strong for 6v6, keep it or nerf it",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#kg7vulcan",
+          "#mw4sniper",
+          "#mw4loadout",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#kg7vulcan",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    }
+  ]
 }
