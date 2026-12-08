@@ -1597,6 +1597,42 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "mid",
+      "time": "13:00",
+      "gun": "ppsh-41",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "FTAC Silent Recon",
+        "Hanbit RDR-Tiger 50",
+        "53 Round Mag",
+        "MT-L5 Jinhwa",
+        "Schlager Visiv-5"
+      ],
+      "hook": "sleeper-to-meta glow-up hook (two weeks ago a sleeper, now a top-2 close-range SMG after the Reloaded buff) + 1110 RPM / 53-round suppressed build, send-to-duo; question: PPSh-41 or CSG-35 up close",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#ppsh41",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#ppsh41",
+          "#shorts",
+          "#warzoneloadout",
+          "#warzonemeta"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
