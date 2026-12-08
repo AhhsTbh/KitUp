@@ -1527,6 +1527,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "am",
+      "gun": "axion",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Locus PX3 Canted",
+        "FSS IS300",
+        "Cronen DC-Forge 40",
+        "100 Round Drum",
+        "TA Harrow Stock"
+      ],
+      "hook": "patch-flip rivalry hook (Osprey nerfed, Axion buffed in Season 1 Reloaded, Axion now #1 long range) + 100-round drum / 603 ms TTK at 40 m, screenshot-before-drop; question: did the Osprey nerf go too far",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#axion",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#season1reloaded"
+        ],
+        "youtube": [
+          "#warzone",
+          "#axion",
+          "#shorts",
+          "#warzoneloadout",
+          "#season1reloaded"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "pm",
+      "gun": "iso-nightshade",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Herder 40",
+        "ZLR Carbon-900",
+        "Schlager Visiv-5",
+        "FSS Tac90 Grip",
+        "Demo STP-1"
+      ],
+      "hook": "stealth-stat hook (260 ms TTK up close, suppressed so you stay off the minimap) + long barrel keeps range, save-for-next-match; question: suppressor on SMGs, smart or sweaty",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#isonightshade",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#isonightshade",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
