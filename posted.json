@@ -1633,6 +1633,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "am",
+      "gun": "kastov-762",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "Gauge-12 Mono",
+        "BCS-K 589mm Barrel",
+        "45 Round Mag 7.62",
+        "Hanbit Blitz v.9"
+      ],
+      "hook": "flat-TTK stat hook (600 ms at 10 m and still 600 ms at 40 m) + untouched by Season 1 Reloaded, screenshot-before-drop; question: Kastov 762 or Han 86 for long range",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#kastov762",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#kastov762",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "pm",
+      "gun": "patriot-xmr",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "EXP Undertow Gen. 2",
+        "FSS Tac90 Grip",
+        "35 Round Mag",
+        "EXP TR-Wrap",
+        "7.62 NATO Overpressured"
+      ],
+      "hook": "quiet-headshot-buff hook (Reloaded: head multiplier 1.3x to 1.35x) + 279/311 ms TTK, save-for-next-match; question: Patriot XMR or Kastov 762 as main AR",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#patriotxmr",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#patriotxmr",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
