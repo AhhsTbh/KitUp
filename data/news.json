@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "tag": "Event",
+    "title": "Stay Frosty and Snowball Fight arrive",
+    "body": "Two limited-time Multiplayer modes are scheduled to arrive Dec 9: Stay Frosty and Snowball Fight. Next on the War on Christmas schedule are Seasonal Contraband in DMZ on Dec 11 and a free trial from Dec 18 to 21.",
+    "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+  },
+  {
+    "date": "2026-12-07",
+    "tag": "DMZ",
+    "title": "DMZ Christmas Truce event",
+    "body": "Extract on the same chopper as an enemy squad while both squads carry a Lieutenant Dog Tag case, and both squads earn the Printed Weapon Camo. The truce runs for the rest of Season 1 Reloaded.",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
+  },
+  {
     "date": "2026-12-02",
     "tag": "Patch",
     "title": "Reloaded buffs ARs, SMGs and shotguns",
@@ -68,19 +82,5 @@
     "title": "Veterans Day: C.O.D.E. Valor Pack",
     "body": "All net proceeds from the Valor Pack go to the Call of Duty Endowment. A community mission runs until Nov 25: 5 million DAGOR rides unlocks a $25,000 donation.",
     "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-endowment-veterans-day-valor-pack"
-  },
-  {
-    "date": "2026-11-07",
-    "tag": "Warzone",
-    "title": "Warzone Season 1 stats: Osprey and VEL 46",
-    "body": "Day 2 of MW4 in Warzone. With their top builds, the VEL 46 has the fastest SMG TTK at 567 ms (0-10 m, 952 rpm), the Patriot XMR leads the long-range rifles at 558 ms, and the Cronen Osprey runs 612 ms with 900 m/s bullets. The KG-7 Vulcan sniper carries a 2.6x head multiplier.",
-    "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1"
-  },
-  {
-    "date": "2026-11-02",
-    "tag": "Warzone",
-    "title": "Warzone Season 1 detailed",
-    "body": "MW4 comes to Warzone on Nov 6 with the new Hajin Battle Royale map, the Zodiac Resurgence map, all 33 MW4 weapons and shared progression. Verdansk and Rebirth Island return later in the season.",
-    "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1"
   }
 ]

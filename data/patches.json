@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-07",
+    "season": "Season 1",
+    "title": "Christmas Truce event",
+    "summary": "The Dec 7 update adds the Christmas Truce event to DMZ. There are no weapon changes.",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+    "changes": [],
+    "modes": [
+      "DMZ: new Christmas Truce event. If your squad and an enemy squad extract on the same chopper while both carry a Lieutenant Dog Tag case, both squads earn the Printed Weapon Camo. It runs for the rest of Season 1 Reloaded."
+    ],
+    "other": []
+  },
+  {
+    "date": "2026-12-03",
+    "season": "Season 1",
+    "title": "Season 1 Reloaded fixes",
+    "summary": "The Dec 3 update fixes Gunfight Blueprint loadouts, JAK 12 barrel stats and Equipment near objectives, and closes an Oris 8.6 Razor Apex exploit in Search and Destroy. There are no balance changes.",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+    "changes": [],
+    "modes": [
+      "Gunfight now gives Blueprint variants instead of base weapons when Blueprint loadouts are used.",
+      "Equipment can be used near Domination flags and bomb sites again.",
+      "Closed an exploit with the Oris 8.6 Razor Apex attachment before a Search and Destroy round.",
+      "DMZ: a second Stim no longer drops an Argonaut to low health on X01.",
+      "DMZ: Survival Kits can be claimed from the FOB station again, and weapon loot cards now show Apex attachments."
+    ],
+    "other": [
+      "Fixed duplicate rewards showing on Battle Pass tiers 2 and 7.",
+      "JAK 12 barrel attachments now show the correct pros, cons and stats."
+    ]
+  },
+  {
     "date": "2026-12-02",
     "season": "Season 1",
     "title": "Season 1 Reloaded update",
