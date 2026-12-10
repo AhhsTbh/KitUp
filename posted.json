@@ -1703,6 +1703,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "am",
+      "gun": "patriot-xmr",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Cronen R808",
+        "EXP Undertow Gen. 2",
+        "SO 898F 19\"",
+        "50 Round Drum Mag",
+        "Hanbit B56T-L9"
+      ],
+      "hook": "flat-TTK + Reloaded-buff hook (558 ms up close, 582 ms at 40 m, 50-round drum; recoil buffed in Season 1 Reloaded), full build in caption, screenshot-for-tonight; question: Patriot XMR or Axion at range",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#patriotxmr",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#season1reloaded"
+        ],
+        "youtube": [
+          "#warzone",
+          "#patriotxmr",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "pm",
+      "gun": "kastov-762",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Gauge-12 Mono",
+        "FJX Ghostfire 16.3\"",
+        "FSS Fireline Grip",
+        "Spetsnaz S10 Stock",
+        "Schlager Visiv-5"
+      ],
+      "hook": "two-tap-feel stat hook (300 ms TTK up close and only 308 ms at 40 m, barely drops off), full build in caption, save-for-next-match; question: is 600 RPM too slow for 6v6, or AK is still king",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#kastov762",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#kastov762",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
