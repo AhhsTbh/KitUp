@@ -1843,6 +1843,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "am",
+   "gun": "oden",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "SZ Lonewolf Holo",
+    "TV Multical-77",
+    "Rockfall-900 Barrel",
+    "30 Round Mag",
+    "12.7x55mm High Velocity"
+   ],
+   "hook": "rival-TTK hook vs the #1 Axion (580 vs 595 ms at 10-40 m, same 580 ms up close) + buffed Nov 19 and Season 1 Reloaded, slept-on, screenshot-send-to-duo; question: Oden or Axion",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#oden",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#oden",
+     "#shorts",
+     "#warzoneloadout",
+     "#mw4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "pm",
+   "gun": "type-73",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "Gauge-12 Mono",
+    "ZLR Type C",
+    "Schlager Visiv-5",
+    "Assault-L9 Wood Grip",
+    "Bruen Renegade Grip"
+   ],
+   "hook": "tier-climb hook (Type 73 LMG moved up to Meta tier Dec 7) + 349/350 ms TTK barely drops off, save-for-next-match; question: Type 73 or Kastov 762 for holding a lane",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#type73",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#type73",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
