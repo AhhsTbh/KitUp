@@ -1913,6 +1913,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "am",
+   "gun": "vel-46",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "XRK Herder 40",
+    "VB-46 Series 11",
+    "60 Round Drum",
+    "V46 R-Skel Grip",
+    "4.6x30mm High Velocity"
+   ],
+   "hook": "nerf-proof hook (Season 1 Reloaded nerfed it, still #1 sniper support SMG) + 567 ms TTK up close / 952 RPM / 60-round drum, screenshot-send-to-sniper-duo; question: VEL 46 or M4 next to your sniper",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#vel46",
+     "#warzoneloadout",
+     "#warzonesniper",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#vel46",
+     "#shorts",
+     "#warzoneloadout",
+     "#mw4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "pm",
+   "gun": "cronen-squall",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "ZLR Type C",
+    "ZLR Cold Echo",
+    "FSS Tac90 Grip",
+    "30 Round Mag",
+    "FJX C-Band"
+   ],
+   "hook": "little-brother rivalry hook (Osprey gets the hype, Squall is A tier too) + suppressed, 312 ms up close / 325 ms at range barely drops, save-for-next-match; question: Squall or Osprey",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#cronensquall",
+     "#mw4loadout",
+     "#classsetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#cronensquall",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
