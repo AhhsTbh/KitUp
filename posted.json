@@ -1983,6 +1983,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "am",
+   "gun": "wz55-striga",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "Full Port Comp",
+    "GW Sender 500",
+    "50 Round Drum Mag",
+    "Matuzek 532-L Grip",
+    "Wire Stock"
+   ],
+   "hook": "handling-rivalry stat hook (161 ms ADS vs VEL 46 185 and PPSh-41 210, fastest-handling meta SMG) + still meta after Dec 2 nerf, 50-round drum, screenshot-before-drop; question: Striga or VEL 46 up close",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#wz55striga",
+     "#warzoneloadout",
+     "#warzonesmg",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#wz55striga",
+     "#shorts",
+     "#warzoneloadout",
+     "#mw4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "pm",
+   "gun": "oden",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "ZLR Type C",
+    "VLK SH-S12",
+    "FSS Fireline Grip",
+    "30 Round Mag",
+    "XRK Clutch-LS"
+   ],
+   "hook": "flat-TTK + quiet headshot buff hook (290 ms up close, 291 ms at 40 m; Reloaded head multiplier 1.4x to 1.48x), slept-on angle, save-for-next-match; question: slept on or too slow at 413 RPM",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#oden",
+     "#mw4loadout",
+     "#modernwarfare4",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#oden",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
