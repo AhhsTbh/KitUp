@@ -1,11 +1,16 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-15",
  "trend": {
   "status": "data_unavailable",
   "days": 4,
   "reason": "Rising, Stable and Falling need at least 14 days of pick-rate history."
  },
  "weapons": {
+  "han-86": {
+   "status": "Recently buffed",
+   "date": "2026-12-14",
+   "patch": "December 14 update"
+  },
   "oden": {
    "status": "Recently buffed",
    "date": "2026-12-02",
@@ -21,15 +26,20 @@
    "date": "2026-12-02",
    "patch": "Season 1 Reloaded update"
   },
+  "wz55-striga": {
+   "status": "Recently buffed",
+   "date": "2026-12-14",
+   "patch": "December 14 update"
+  },
   "x58-nyx": {
    "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   },
   "finn-lmg": {
    "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   },
   "type-73": {
    "status": "Recently buffed",
@@ -38,8 +48,8 @@
   },
   "warlord": {
    "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   },
   "axion": {
    "status": "Recently buffed",
@@ -48,13 +58,13 @@
   },
   "rezi-12": {
    "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   },
   "mosin-nagant": {
-   "status": "Recently nerfed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "status": "Recently buffed",
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   },
   "oris-86": {
    "status": "Recently nerfed",
@@ -68,13 +78,23 @@
   },
   "csg-35": {
    "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   },
   "mar-9": {
    "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
+   "date": "2026-12-14",
+   "patch": "December 14 update"
+  },
+  "cronen-osprey": {
+   "status": "Recently buffed",
+   "date": "2026-12-14",
+   "patch": "December 14 update"
+  },
+  "jak-12": {
+   "status": "Recently nerfed",
+   "date": "2026-12-14",
+   "patch": "December 14 update"
   }
  }
 }

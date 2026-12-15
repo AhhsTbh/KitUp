@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15",
+    "tag": "DMZ",
+    "title": "Resupply Run: X01 starts in DMZ",
+    "body": "Resupply Run: X01 is scheduled for Dec 15 to Jan 5. Trade supplies for high-value items through orders in X01, and finish every order to earn an Advanced SERE Kit.",
+    "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+  },
+  {
+    "date": "2026-12-14",
+    "tag": "Patch",
+    "title": "JAK 12 nerfed, Osprey and shotguns buffed",
+    "body": "The Dec 14 update cuts the JAK 12's range and mid damage, and drops its DMZ max damage from 100 to 46. The Cronen Osprey's max damage range grows to 30.23 m, and the Warlord, Rezi 12, CSG-35, Wz.55 Striga and MAR-9 get buffs.",
+    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
+  },
+  {
     "date": "2026-12-09",
     "tag": "Event",
     "title": "Stay Frosty and Snowball Fight arrive",
@@ -68,19 +82,5 @@
     "title": "Flinch cut and range buffs for most guns",
     "body": "The Nov 13 update cuts flinch on ARs, SMGs, LMGs and pistols and stretches damage ranges on most guns, with big jumps for the M4, PPSh-41 and Wz.55 Striga. The Patriot XMR loses its mid damage tier and the Mosin-Nagant's max damage range is cut 63%.",
     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
-  },
-  {
-    "date": "2026-11-11",
-    "tag": "Patch",
-    "title": "Hitscan range nearly quadrupled",
-    "body": "The Nov 11 update gives every ballistic gun a 3.91x hitscan increase, with true hitscan range now about 35 m, and cuts bullet connection time by 34 ms. Long-range ARs benefit most.",
-    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
-  },
-  {
-    "date": "2026-11-11",
-    "tag": "Event",
-    "title": "Veterans Day: C.O.D.E. Valor Pack",
-    "body": "All net proceeds from the Valor Pack go to the Call of Duty Endowment. A community mission runs until Nov 25: 5 million DAGOR rides unlocks a $25,000 donation.",
-    "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-endowment-veterans-day-valor-pack"
   }
 ]
