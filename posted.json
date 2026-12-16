@@ -2123,6 +2123,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "am",
+   "gun": "kg7-vulcan",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "Gauge-12 Mono",
+    "Haebang RMT762 29\"",
+    "TT G76-RP Stock",
+    "7.62x54mmR High Velocity",
+    "KT76 Light Bolt"
+   ],
+   "hook": "second-chance capacity hook (miss the first shot, 9 more in the 10-round mag) + Reloaded ADS buff 610 to 590 ms, send-to-the-sniper-teammate; question: snipers in Warzone, skill or just annoying",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#kg7vulcan",
+     "#warzoneloadout",
+     "#warzonesniper",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#kg7vulcan",
+     "#shorts",
+     "#warzoneloadout",
+     "#warzonesniper"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "pm",
+   "gun": "cronen-osprey",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "XRK Mil-Tac Suppressor",
+    "Cronen 56",
+    "5.56 NATO Overpressured",
+    "60 Round Mag",
+    "FSS Tac90 Grip"
+   ],
+   "hook": "fresh-patch number hook (Dec 14: nearly 5 extra meters of max damage, 25.4 m to 30.23 m), try-it-tonight; question: Osprey or Axion for best MW4 AR",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#cronenosprey",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#cronenosprey",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
