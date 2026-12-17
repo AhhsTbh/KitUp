@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16",
+    "tag": "Event",
+    "title": "Seasonal Supply Crates hit Warzone",
+    "body": "Seasonal Supply Crates are scheduled to drop in Hajin from Dec 16, with either high-tier loot or a naughty surprise inside. Next up is the Modern Warfare 4 free trial, from Dec 18 at 10am PT to Dec 21 at 10am PT, with two Campaign missions, select Multiplayer and the full DMZ experience.",
+    "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+  },
+  {
     "date": "2026-12-15",
     "tag": "DMZ",
     "title": "Resupply Run: X01 starts in DMZ",
@@ -74,13 +81,6 @@
     "tag": "Patch",
     "title": "Drill Charge nerfed, Joint Fire every Friday",
     "body": "The Nov 16 update cuts the Drill Charge's impact damage at range by 75% (close range is unchanged) and makes Joint Fire a 24-hour event every Friday through Season 1. Infinity Ward is also investigating loadouts that reset after Wager Matches and between logins.",
-    "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
-  },
-  {
-    "date": "2026-11-13",
-    "tag": "Patch",
-    "title": "Flinch cut and range buffs for most guns",
-    "body": "The Nov 13 update cuts flinch on ARs, SMGs, LMGs and pistols and stretches damage ranges on most guns, with big jumps for the M4, PPSh-41 and Wz.55 Striga. The Patriot XMR loses its mid damage tier and the Mosin-Nagant's max damage range is cut 63%.",
     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes"
   }
 ]
