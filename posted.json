@@ -2193,6 +2193,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "am",
+   "gun": "iso-nightshade",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "ZLR Mag-Z 9\"",
+    "40 Round Mag",
+    "Demo STP-1",
+    "EXP G2-44 Stock",
+    "9mm Parabellum High Velocity"
+   ],
+   "hook": "survived-the-nerf hook (Dec 2 damage/range/ADS nerf, TTK up close still 585 ms), full build in caption, send-to-the-teammate-who-dropped-it; question: ISO Nightshade or CSG-35 up close",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#isonightshade",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#isonightshade",
+     "#shorts",
+     "#warzoneloadout",
+     "#mw4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "pm",
+   "gun": "csg-35",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "EXP Forage-Tac",
+    "CQC Stop",
+    "40 Round Mag",
+    "RASH-90 Heavy Stock",
+    "9mm Parabellum Overpressured"
+   ],
+   "hook": "underdog-beats-the-meta stat hook (255 ms TTK vs VEL 46 258 ms up close) + Dec 14 kick buff (-6%), no Apex needed, try-it-tonight; question: CSG-35 or VEL 46",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#csg35",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#csg35",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
