@@ -1107,6 +1107,36 @@
      "ttk": 550,
      "ttkRange": "0–10m"
     }
+   ],
+   "jak-12": [
+    {
+     "n": "Close Range",
+     "top": true,
+     "rank": null,
+     "updated": "2026-12-07",
+     "att": [
+      {
+       "s": "Muzzle",
+       "n": "EXP Firelite 12"
+      },
+      {
+       "s": "Barrel",
+       "n": "XRK Rev-1200"
+      },
+      {
+       "s": "Laser",
+       "n": "Pulse-MW Laser"
+      },
+      {
+       "s": "Magazine",
+       "n": "30 Round Drum"
+      },
+      {
+       "s": "Underbarrel",
+       "n": "Mire-50 Tac Grip"
+      }
+     ]
+    }
    ]
   },
   "resurgence": {},

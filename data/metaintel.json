@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-17",
  "trend": {
   "status": "data_unavailable",
   "days": 4,
@@ -10,21 +10,6 @@
    "status": "Recently buffed",
    "date": "2026-12-14",
    "patch": "December 14 update"
-  },
-  "oden": {
-   "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
-  },
-  "hyeon-burst": {
-   "status": "Recently changed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
-  },
-  "patriot-xmr": {
-   "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
   },
   "wz55-striga": {
    "status": "Recently buffed",
@@ -41,20 +26,10 @@
    "date": "2026-12-14",
    "patch": "December 14 update"
   },
-  "type-73": {
-   "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
-  },
   "warlord": {
    "status": "Recently buffed",
    "date": "2026-12-14",
    "patch": "December 14 update"
-  },
-  "axion": {
-   "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
   },
   "rezi-12": {
    "status": "Recently buffed",
@@ -65,16 +40,6 @@
    "status": "Recently buffed",
    "date": "2026-12-14",
    "patch": "December 14 update"
-  },
-  "oris-86": {
-   "status": "Recently nerfed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
-  },
-  "cronen-squall": {
-   "status": "Recently buffed",
-   "date": "2026-12-02",
-   "patch": "Season 1 Reloaded update"
   },
   "csg-35": {
    "status": "Recently buffed",
