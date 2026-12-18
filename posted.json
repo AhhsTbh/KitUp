@@ -2263,6 +2263,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "am",
+   "gun": "mosin-nagant",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "Schlager 7x",
+    "FTAC Silent Recon",
+    "Mosin K025 Barrel",
+    "XRK Clutch-LS",
+    "7.62x54mmR High Velocity"
+   ],
+   "hook": "category-twist hook (technically a marksman rifle, still S tier) + snipe-on-the-move stats (340 ms ADS, 240 ms sprint to fire), full build in caption, send-to-the-teammate-getting-beamed; question: quick-scoping skill or luck",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#mosinnagant",
+     "#warzonesniper",
+     "#warzoneloadout",
+     "#mw4"
+    ],
+    "youtube": [
+     "#warzone",
+     "#mosinnagant",
+     "#shorts",
+     "#warzonesniper",
+     "#warzoneloadout"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "pm",
+   "gun": "m4",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "FSS IS300",
+    "FT Cannonade 7\"",
+    "FSS Tac90 Grip",
+    "45 Round Mag",
+    "Schlager STB Grip"
+   ],
+   "hook": "free-trial-weekend timely hook (MW4 free trial Dec 18-21) + untouched in both December patches, A tier or better everywhere, 296/337 ms TTK, save-and-send-to-the-friend-on-the-trial; question: first gun a new player should level",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#m4",
+     "#mw4loadout",
+     "#mw4freetrial",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#m4",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
