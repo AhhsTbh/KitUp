@@ -2333,6 +2333,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "am",
+   "gun": "csg-35",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "EXP Forage-Hvy",
+    "40 Round Mag",
+    "Matuzek Fire-Pro",
+    "XRK Slight Stock",
+    "SA Laz-500"
+   ],
+   "hook": "SEO-first 'Best CSG-35 loadout for Warzone Season 1 Reloaded' opener (copies the format of the account's top TikTok, Axion Nov 27) + #1 close range, 550 ms TTK at 1200 RPM, full build in caption, screenshot-before-drop; question: last slot, laser or Hand Stop grip (sources split)",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#csg35",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#warzone",
+     "#csg35",
+     "#shorts",
+     "#warzoneloadout",
+     "#warzonemeta"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "pm",
+   "gun": "axion",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "FSS IS300",
+    "SA DMN-L 30\"",
+    "Schlager Visiv-5",
+    "FSS Fireline Grip",
+    "GS50 Grip"
+   ],
+   "hook": "no-optic curiosity hook (the #1 MW4 gun doesn't even need an optic, iron-sight long-barrel build) + 255/321 ms TTK, save-for-next-match; question: iron sights or optic",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#axion",
+     "#mw4loadout",
+     "#callofduty",
+     "#mw4meta"
+    ],
+    "youtube": [
+     "#mw4",
+     "#axion",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
