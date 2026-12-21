@@ -2473,6 +2473,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "am",
+      "gun": "cronen-osprey",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Locus PX3 Canted",
+        "FSS IS300",
+        "IO-556 Tac 18\"",
+        "FSS Fireline Grip",
+        "60 Round Mag"
+      ],
+      "hook": "SEO-first + slept-on angle ('Best Cronen Osprey loadout for Warzone right now, and it's slept on'): Reloaded nerf, still 612 ms up close, 60-round mag, screenshot-before-drop; question: Axion took its spot, does the Osprey deserve it back",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#cronenosprey",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#cronenosprey",
+          "#shorts",
+          "#warzoneloadout",
+          "#mw4"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "pm",
+      "gun": "vel-46",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Herder 40",
+        "VB-46 Series 11",
+        "XRK Clutch-LS",
+        "V46 R-Skel Grip",
+        "FSS Fireline Grip"
+      ],
+      "hook": "curiosity-gap rivalry hook (VEL 46 and ISO Nightshade 2 ms apart up close, only one is S tier) + 258/401 ms TTK, send-to-duo; question: VEL 46 or ISO Nightshade, who's actually better",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#vel46",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#mw4meta"
+        ],
+        "youtube": [
+          "#mw4",
+          "#vel46",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
