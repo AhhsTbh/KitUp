@@ -2543,6 +2543,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "am",
+      "gun": "axion",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "Locus PX3 Canted",
+        "FSS IS300",
+        "SA DMN-L 30\"",
+        "FSS Fireline Grip",
+        "100 Round Drum"
+      ],
+      "hook": "tiny-gap stat hook ('8 ms': all the Axion loses from 10 m to 40 m, 595/603 ms) + #1 long range on the trackers, 100-round drum, screenshot-and-send-to-duo; question: does the Axion get nerfed in Season 2, yes or no",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#axion",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#warzone",
+          "#axion",
+          "#shorts",
+          "#warzoneloadout",
+          "#warzonemeta"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "pm",
+      "gun": "kg7-vulcan",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "Corvus Avis-0",
+        "Haebang Naseon v.5 26\"",
+        "KT76 Light Bolt",
+        "TT G76-RP Stock",
+        "Haebang YNC-45"
+      ],
+      "hook": "call-out hook ('Stop hardscoping with the KG-7 Vulcan') + quickscope build on the S-tier sniper, 10-round mag, save-and-send-to-the-headglitch-camper; question: KG-7 Vulcan or Signal 50 for quickscoping",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#kg7vulcan",
+          "#mw4loadout",
+          "#quickscope",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#kg7vulcan",
+          "#shorts",
+          "#mw4loadout",
+          "#quickscope"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
