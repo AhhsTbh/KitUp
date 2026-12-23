@@ -2613,6 +2613,76 @@
         "tiktok",
         "youtube"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "am",
+      "gun": "ppsh-41",
+      "mode": "warzone",
+      "kind": "floating",
+      "build": [
+        "FTAC Silent Recon",
+        "Hanbit RDR-Tiger 50",
+        "53 Round Mag",
+        "MT-L5 Jinhwa",
+        "Schlager Visiv-5"
+      ],
+      "hook": "SEO-first opener (copies the account's top TikTok format) + suppressed/off-the-minimap angle (borrowed from the ISO Nightshade post that did 2nd best), 1110 RPM / 53 rounds, S tier with only the CSG-35 ahead, screenshot-before-drop; question: does it take #1 from the CSG-35 before Season 2, yes or no",
+      "hashtags": {
+        "tiktok": [
+          "#warzone",
+          "#ppsh41",
+          "#warzoneloadout",
+          "#warzonemeta",
+          "#mw4"
+        ],
+        "youtube": [
+          "#warzone",
+          "#ppsh41",
+          "#shorts",
+          "#warzoneloadout",
+          "#warzonemeta"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "pm",
+      "gun": "iso-nightshade",
+      "mode": "multiplayer",
+      "kind": "floating",
+      "build": [
+        "XRK Herder 40",
+        "Demo Kilo90 Stock",
+        "ZLR Veloci Gen.2",
+        "40 Round Mag",
+        "FSS Tac90 Grip"
+      ],
+      "hook": "SEO-first 'Best ISO Nightshade class setup' opener + no-optic/no-laser suppressed flank build, 260 ms TTK up close, save-and-send-to-the-flanker; question: three-way MW4 SMG king poll (ISO Nightshade, VEL 46 or CSG-35)",
+      "hashtags": {
+        "tiktok": [
+          "#mw4",
+          "#isonightshade",
+          "#mw4loadout",
+          "#bestclasssetup",
+          "#callofduty"
+        ],
+        "youtube": [
+          "#mw4",
+          "#isonightshade",
+          "#shorts",
+          "#mw4loadout",
+          "#callofduty"
+        ]
+      },
+      "networks": [
+        "tiktok",
+        "youtube"
+      ]
     }
   ]
 }
