@@ -2893,6 +2893,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "am",
+   "gun": "finn-lmg",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "SZ Helios Holo",
+    "FSS IS300",
+    "TA Sustain-99 20\"",
+    "Schlager KM60-G",
+    "5.56 NATO High Velocity"
+   ],
+   "hook": "stat-pair range hook ('764 ms at 10 m. 812 ms at 80 m.'): barely loses kill speed at range, #1 LMG, 100 rounds wipe a squad, screenshot-before-drop; question: FiNN LMG or Axion for long range",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#finnlmg",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#callofdutywarzone"
+    ],
+    "youtube": [
+     "#warzone",
+     "#finnlmg",
+     "#shorts",
+     "#warzoneloadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "pm",
+   "gun": "han-86",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "SZ Prima-4 Dot",
+    "HAN 86 Silenced 413mm",
+    "FSS Tac90 Grip",
+    "Meiko L9P-Fold",
+    "Schlager Visiv-5"
+   ],
+   "hook": "buff-news + slept-on hook (Dec 14 headshot buff, still slept on) + silenced 413mm barrel keeps you off the minimap, 243 ms TTK up close, save-and-try-tonight; question: slept on or still mid",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#han86",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#han86",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
