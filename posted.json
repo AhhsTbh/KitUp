@@ -2963,6 +2963,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "am",
+   "gun": "vel-46",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "TA TacPro-56",
+    "RV-B v2 Barrel",
+    "FSS Fireline Grip",
+    "EXP U-Turn Stock",
+    "4.6x30mm High Velocity"
+   ],
+   "hook": "SEO-first aggressive-player opener ('Best VEL 46 loadout for Warzone if you play aggressive'), the no-drum run-and-gun close-range build, 567 ms TTK up close at 952 RPM, screenshot-and-run-it; question: drum or no drum on the VEL 46",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#vel46",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#callofdutywarzone"
+    ],
+    "youtube": [
+     "#warzone",
+     "#vel46",
+     "#shorts",
+     "#warzoneloadout",
+     "#mw4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "pm",
+   "gun": "cronen-squall",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "ZLR Cold Echo",
+    "ZLR Type C",
+    "FSS Tac90 Grip",
+    "FJX C-Band",
+    "30 Round Mag"
+   ],
+   "hook": "SEO-first 'Best Cronen Squall class setup' opener + suppressed ZLR Cold Echo, 312/325 ms TTK, Reloaded headshot multiplier 1.35 to 1.45, save-and-run-tonight; question: should the Squall be S tier, yes or no",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#cronensquall",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#cronensquall",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
