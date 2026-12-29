@@ -1,65 +1,9 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-29",
  "trend": {
   "status": "data_unavailable",
   "days": 4,
   "reason": "Rising, Stable and Falling need at least 14 days of pick-rate history."
  },
- "weapons": {
-  "han-86": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "wz55-striga": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "x58-nyx": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "finn-lmg": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "warlord": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "rezi-12": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "mosin-nagant": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "csg-35": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "mar-9": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "cronen-osprey": {
-   "status": "Recently buffed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  },
-  "jak-12": {
-   "status": "Recently nerfed",
-   "date": "2026-12-14",
-   "patch": "December 14 update"
-  }
- }
+ "weapons": {}
 }
