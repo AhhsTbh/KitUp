@@ -3033,6 +3033,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "am",
+   "gun": "wz55-striga",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "Full Port Comp",
+    "GW Sender 500",
+    "50 Round Drum Mag",
+    "Matuzek 532-L Grip",
+    "Wire Stock"
+   ],
+   "hook": "tracker-rivalry hook (Striga now ranked above the ISO Nightshade in this week's Warzone meta) + no-optic build, 50-round drum, 96 ms sprint to fire, 617 ms TTK up close, screenshot-and-run-with-duo; question: Striga or ISO Nightshade up close",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#wz55striga",
+     "#warzoneloadout",
+     "#warzonemeta",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#warzone",
+     "#wz55striga",
+     "#warzoneloadout",
+     "#shorts",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "pm",
+   "gun": "oden",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "TV Multical-77",
+    "NXK-9F Comb",
+    "12.7x55mm Overpressured",
+    "30 Round Mag",
+    "FSS Tac90 Grip"
+   ],
+   "hook": "shots-to-kill hook ('3 shots to kill, up close or at mid range') + Overpressured rounds, 290/291 ms TTK, save-and-try-next-match; question: Oden or Kastov 762 for a hard-hitting AR",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#oden",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#modernwarfare4"
+    ],
+    "youtube": [
+     "#mw4",
+     "#oden",
+     "#mw4loadout",
+     "#shorts",
+     "#modernwarfare4"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
