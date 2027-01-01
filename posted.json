@@ -3243,6 +3243,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "am",
+   "gun": "iso-nightshade",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "ZLR Mag-Z 9\"",
+    "40 Round Mag",
+    "Demo STP-1",
+    "EXP G2-44 Stock",
+    "9mm Parabellum High Velocity"
+   ],
+   "hook": "minimalist-build hook ('No muzzle. No optic. No laser.') + every slot into handling/velocity + 40-round mag, 923 RPM, screenshot-before-first-drop-of-2027; question: ISO Nightshade or PPSh-41 for close range",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#isonightshade",
+     "#warzoneloadout",
+     "#mw4",
+     "#callofdutywarzone"
+    ],
+    "youtube": [
+     "#warzone",
+     "#isonightshade",
+     "#warzoneloadout",
+     "#mw4",
+     "#shorts"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "pm",
+   "gun": "csg-35",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "EXP Forage-Hvy",
+    "XRK Slight Stock",
+    "Matuzek Fire-Pro",
+    "9mm Parabellum Overpressured",
+    "40 Round Mag"
+   ],
+   "hook": "fire-rate shock hook ('20 bullets a second', 1200 RPM) + heavy silencer/Overpressured, 255 ms TTK up close, save-for-next-match; question: would you run it in Ranked Play when Season 2 lands",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#csg35",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#csg35",
+     "#mw4loadout",
+     "#bestclasssetup",
+     "#shorts"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
