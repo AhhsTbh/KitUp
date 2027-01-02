@@ -3313,6 +3313,76 @@
     "tiktok",
     "youtube"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "am",
+   "gun": "mosin-nagant",
+   "mode": "warzone",
+   "kind": "floating",
+   "build": [
+    "Schlager 7x",
+    "FTAC Silent Recon",
+    "Mosin K025 Barrel",
+    "XRK Clutch-LS",
+    "7.62x54mmR High Velocity"
+   ],
+   "hook": "rival-stat hook ('270 ms faster ADS than the KG-7 Vulcan', 340 vs 610 ms) + 240 ms sprint to fire, snipe-on-the-move, still meta going into Season 2, screenshot-before-drop; question: Mosin or KG-7 Vulcan in your loadout",
+   "hashtags": {
+    "tiktok": [
+     "#warzone",
+     "#mosinnagant",
+     "#warzonesniper",
+     "#warzoneloadout",
+     "#warzonemeta"
+    ],
+    "youtube": [
+     "#warzone",
+     "#mosinnagant",
+     "#shorts",
+     "#warzonesniper",
+     "#warzoneloadout"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "pm",
+   "gun": "m4",
+   "mode": "multiplayer",
+   "kind": "floating",
+   "build": [
+    "FSS IS300",
+    "FT Cannonade 7\"",
+    "FSS Tac90 Grip",
+    "Schlager STB Grip",
+    "5.56 NATO Overpressured"
+   ],
+   "hook": "patch-proof hook (no patch has touched the M4 since November, still top-tier) + Overpressured/Cannonade build, 296 ms TTK up close, save-for-next-match; question: does Season 2 finally nerf it",
+   "hashtags": {
+    "tiktok": [
+     "#mw4",
+     "#m4",
+     "#mw4loadout",
+     "#mw4meta",
+     "#callofduty"
+    ],
+    "youtube": [
+     "#mw4",
+     "#m4",
+     "#shorts",
+     "#mw4loadout",
+     "#callofduty"
+    ]
+   },
+   "networks": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
